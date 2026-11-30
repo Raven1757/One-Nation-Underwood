@@ -3,7 +3,7 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 1042,
         "fields": {
-            "description": "You and Claire sit in the White House, now empty, all yours. You knew it was always meant to be but you never expected this. Your plans were completely successful, the coup was orchestrated and the gun went off without a hitch. You now stood the strongest man in American, in the world. What else could you be? You were the best of the best. Well that was exaggerating of course. You didn't really think i was talking about myself right? No, I've learned to never overestimate my chances. I may be president but that doesn't mean anything if i ain't willing to do what it takes to keep it. There is only one path forward. The one the people want to hear"
+            "description": "You and Claire sit in the White House, now empty, all yours. You knew it was always meant to be but you never expected this. Your plans were completely successful, the coup was orchestrated and the gun went off without a hitch. You now stood the strongest man in American, in the world. What else could you be? You were the best of the best. Well that was exaggerating of course. You didn't really think i was talking about myself right? No, I've learned to never overestimate my chances. I may be president but that doesn't mean anything if i ain't willing to do what it takes to keep it. There is only one path forward. The one the people want to hear..."
         }
     },
     {
@@ -59,14 +59,14 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 1052,
         "fields": {
-            "description": "The Chinese have finally come to their senses. With their delegation arriving to Washington the terms of Feng's return have been finalized and we will get a massive win. China has been the biggest thorn in America's side for decades but they decided to strike right when Walker was weakest. I'm grateful for that because now i can rip them off for the return of Feng. The truth is that I don't think the Chinese government ever wanted to rig our elections"
+            "description": "The Chinese have finally come to their senses. With their delegation arriving to Washington the terms of Feng's return have been finalized and we will get a massive win. China has been the biggest thorn in America's side for decades but they decided to strike right when Walker was weakest. I'm grateful for that because now I'm the one who's negotiating and now I can rip them off for the return of Feng."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 1077,
         "fields": {
-            "description": "AMWORKS QUESTIONS"
+            "description": "Congress has never been useful after a midterm election, that's clear to everyone but this one seems even less cooperative than normally, luckily for me, I already planned for this. FEMA funds have already been pushed towards AmWorks, Barney is one phone call away from finally making D.C fully employed. All that's left is to determine whether I actually want to risk angering Republicans even further by doing something this radical. "
         }
     },
     {
@@ -122,7 +122,7 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 1063,
         "fields": {
-            "description": "Donald Trump is attacking you almost daily on your 2002 vote in favor of the Iraq War. How do you plan to respond?"
+            "description": "With your renomination secured it's time to make the final choice. The vice presidency is one of the most important offices in the entire nation. I promised Claire that I would make her my vice president but Cathy Durant has been very insistent on nominating her. It all comes down to me however, I have the power to choose who gets nominated..."
         }
     },
     {
@@ -138,7 +138,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1067,
         "fields": {
             "priority": -6,
-            "description": "While attending a 9/11 memorial event today, you were caught on video going limp and being carried into a van, apparently for medical attention. Do you have any comment?"
+            "description": "As expected, William Conway has won the Republican nomination, he is clearly dominating the polls and all of the country is expecting a landslide victory against me. Conway isn't invincible however. He has been the presumptive nominee for months now and thus has exposed him to many scandals. All that's left is too decide what strategy I should use to fight against him."
         }
     },
     {
@@ -207,14 +207,14 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 20836,
         "fields": {
-            "description": "#Sharp Questions"
+            "description": "#Haas Questions"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 20837,
         "fields": {
-            "description": "The DNC has officially been deadlocked. You have many options but it's clear that Dunbar won't allow you to get the Presidency, you have to get creative, we obviously won't allow this all to be for nothing will we? Sometimes you have to swallow your pride for the long term."
+            "description": "Curtis Haas has somehow won the nomination. I'm honestly proud of him, he's come a long way since his temporary Senate leadership, Mendoza is probably crying that he couldn't keep himself scandal free enough to keep the senate position. Haas seemingly has no appeal other than Red states and some swing states, even though that's entirely because of my personal unpopularity, no matter what he might be one of our easier opponents. We'll just have to see..."
         }
     },
     {
@@ -407,7 +407,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5173,
         "fields": {
             "question": 1052,
-            "description": "My heart goes out to the victims of this terrible attack. I will give a speech in a few days about the importance of tolerance and diversity in our society."
+            "description": "We will only agree to this if we agree to the bridge being built. Walker might've been a bad President but this idea deserves to see the light of day. The Chinese are not people we want to mess with."
         }
     },
     {
@@ -415,7 +415,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5174,
         "fields": {
             "question": 1052,
-            "description": "My heart goes out to those affected by this terrible attack. My thoughts and prayers are with the great nation of France, and I will travel to France to pay my respects to the victims."
+            "description": "The Chinese clearly want this deal done. They are desperate which means they can be highballed. We will demand the bridge be built as well as a guarantee of non-aggression in the South China sea. If we have the Chinese desperate we should at least use it to get some concessions."
         }
     },
     {
@@ -423,7 +423,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5175,
         "fields": {
             "question": 1052,
-            "description": "My heart goes out to the victims of this terrible attack. I will give a speech in a few days about the importance of defeating ISIS and religious extremism in all of its forms."
+            "description": "We need to play hardball, the bridge, non aggression guarantees, hell we could try for a Taiwan recognition. They either agree to peace or don't get their precious oligarch back."
         }
     },
     {
@@ -567,23 +567,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5212,
         "fields": {
             "question": 1063,
-            "description": "Donald Trump is lying when says he opposed the war. I challenge him to produce a single public statement that he made <em>before</em> the Iraq War started -- as opposed to years after the fact."
-        }
-    },
-    {
-        "model": "campaign_trail.answer",
-        "pk": 5213,
-        "fields": {
-            "question": 1063,
-            "description": "Donald Trump has shown an alarming lack of knowledge about even the basics of U.S. foreign policy. He would set us back many, many years on our objectives in Europe, Asia, the Middle East, and elsewhere."
-        }
-    },
-    {
-        "model": "campaign_trail.answer",
-        "pk": 5214,
-        "fields": {
-            "question": 1063,
-            "description": "If I knew what I know now, I wouldn't have voted \"yes\". But real culprit of this war was George Bush and the Republicans, using faulty intelligence."
+            "description": "We can sway some voices Claire's way. She has earned to have a spot next to me on the ticket."
         }
     },
     {
@@ -591,7 +575,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5215,
         "fields": {
             "question": 1063,
-            "description": "My vote in favor of this authorization was one of the toughest of my career. And I will admit, the war didn't go as well as Bush promised it would. But ultimately, we removed a murderous dictator and replaced him a parliamentary democracy."
+            "description": "Claire is a good person, she knows what she wants but in this case i don't think it's the best thing we can do right now. She'll understand that keeping our power is more important than the nomination. We can always do it later."
         }
     },
     {
@@ -639,7 +623,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5227,
         "fields": {
             "question": 1067,
-            "description": "After months of hard campaigning, what seemed to be a minor cough has turned into something more. Unfortunately it looks like I will need to take some days off from the campaign to rest and recuperate."
+            "description": "Conway is clearly a strong candidate. All we need to do is "
         }
     },
     {
@@ -871,7 +855,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5262,
         "fields": {
             "question": 1077,
-            "description": "I am the most progressive candidate ever for President of the United States. We are pushing for a higher minimum wage, better health care, immigration reform, and police reform. Tim Kaine stands fully behind that agenda."
+            "description": "Barney, the funds are ready. The second you announce that D.C homelessness is a state of emergency then we will redirect the FEMA funding your way. All I'm waiting on is your speech."
         }
     },
     {
@@ -879,7 +863,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5263,
         "fields": {
             "question": 1077,
-            "description": "I made my selection based on who is most qualified to serve as President, should the situation ever arise. Tim Kaine has served as a Governor and a Senator over the couse of many years, and he is a reliably progressive Democrat."
+            "description": "Barney, we'll hold back for just a bit, the funds are still there, just give me a few weeks and I'll send you all the money you'll need."
         }
     },
     {
@@ -895,7 +879,7 @@ campaignTrail_temp.answers_json = [
         "pk": 20838,
         "fields": {
             "question": 20837,
-            "description": "Call Mrs. Dunbar and Mrs. Sharp to discuss how to move forward, the republicans already have a huge advantage and we cannot allow them to get even more."
+            "description": "Congratulations to Mr. Haas, I hope we can have a respectful campaign. He has come a long way to get to this place. I have nothing but respect for him"
         }
     },
     {
@@ -976,6 +960,14 @@ campaignTrail_temp.answers_json = [
         "fields": {
             "question": 21035,
             "description": "I wish to congratulate Senator Mendoza on his nomination, i hope that we can have a respectful campaign."
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 21214,
+        "fields": {
+            "question": 20845,
+            "description": "You are a liar and a fraud Feng. You were nothing but a tool for power and now that you've outlived your purpose you are nothing to me. Leave my office."
         }
     }
 ];
@@ -4805,7 +4797,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1201,
             "state": 1045,
-            "state_multiplier": 0.87
+            "state_multiplier": 0.8
         }
     },
     {
@@ -5532,7 +5524,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 5174,
             "candidate": 1201,
             "affected_candidate": 1201,
-            "global_multiplier": 0.003
+            "global_multiplier": 0.01
         }
     },
     {
@@ -5841,28 +5833,8 @@ campaignTrail_temp.answer_score_global_json = [
         "fields": {
             "answer": 5212,
             "candidate": 1201,
-            "affected_candidate": 1200,
-            "global_multiplier": -0.005
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 3306,
-        "fields": {
-            "answer": 5212,
-            "candidate": 1201,
-            "affected_candidate": 1200,
-            "global_multiplier": -0.00375
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 3307,
-        "fields": {
-            "answer": 5215,
-            "candidate": 1201,
             "affected_candidate": 1201,
-            "global_multiplier": -0.012
+            "global_multiplier": -0.01
         }
     },
     {
@@ -5871,8 +5843,8 @@ campaignTrail_temp.answer_score_global_json = [
         "fields": {
             "answer": 5215,
             "candidate": 1201,
-            "affected_candidate": 1202,
-            "global_multiplier": 0.02
+            "affected_candidate": 1201,
+            "global_multiplier": 0.01
         }
     },
     {
@@ -6314,6 +6286,46 @@ campaignTrail_temp.answer_score_global_json = [
             "affected_candidate": 1200,
             "global_multiplier": -0.02
         }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 21083,
+        "fields": {
+            "answer": 5262,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "global_multiplier": 0.002
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 21205,
+        "fields": {
+            "answer": 5173,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "global_multiplier": 0.005
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 21212,
+        "fields": {
+            "answer": 5175,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "global_multiplier": -0.015
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 21213,
+        "fields": {
+            "answer": 5175,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "global_multiplier": 0.01
+        }
     }
 ];
 
@@ -6326,16 +6338,6 @@ campaignTrail_temp.answer_score_issue_json = [
             "issue": 104,
             "issue_score": 0.65,
             "issue_importance": 2
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 2694,
-        "fields": {
-            "answer": 5263,
-            "issue": 104,
-            "issue_score": 0.5,
-            "issue_importance": 1
         }
     },
     {
@@ -8183,270 +8185,6 @@ campaignTrail_temp.answer_score_state_json = [
     },
     {
         "model": "campaign_trail.answer_score_state",
-        "pk": 20812,
-        "fields": {
-            "answer": 20806,
-            "state": 1000,
-            "candidate": 1201,
-            "affected_candidate": 1202,
-            "state_multiplier": 0
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_state",
-        "pk": 20813,
-        "fields": {
-            "answer": 20806,
-            "state": 1002,
-            "candidate": 1201,
-            "affected_candidate": 1202,
-            "state_multiplier": 0
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_state",
-        "pk": 20814,
-        "fields": {
-            "answer": 20806,
-            "state": 1003,
-            "candidate": 1201,
-            "affected_candidate": 1202,
-            "state_multiplier": 0
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_state",
-        "pk": 20815,
-        "fields": {
-            "answer": 20806,
-            "state": 1005,
-            "candidate": 1201,
-            "affected_candidate": 1202,
-            "state_multiplier": 0
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_state",
-        "pk": 20816,
-        "fields": {
-            "answer": 20806,
-            "state": 1008,
-            "candidate": 1201,
-            "affected_candidate": 1202,
-            "state_multiplier": 0
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_state",
-        "pk": 20817,
-        "fields": {
-            "answer": 20806,
-            "state": 1009,
-            "candidate": 1201,
-            "affected_candidate": 1202,
-            "state_multiplier": 0
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_state",
-        "pk": 20818,
-        "fields": {
-            "answer": 20806,
-            "state": 1011,
-            "candidate": 1201,
-            "affected_candidate": 1202,
-            "state_multiplier": 0
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_state",
-        "pk": 20819,
-        "fields": {
-            "answer": 20806,
-            "state": 1015,
-            "candidate": 1201,
-            "affected_candidate": 1202,
-            "state_multiplier": 0
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_state",
-        "pk": 20820,
-        "fields": {
-            "answer": 20806,
-            "state": 1016,
-            "candidate": 1201,
-            "affected_candidate": 1202,
-            "state_multiplier": 0
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_state",
-        "pk": 20821,
-        "fields": {
-            "answer": 20806,
-            "state": 1017,
-            "candidate": 1201,
-            "affected_candidate": 1202,
-            "state_multiplier": 0
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_state",
-        "pk": 20822,
-        "fields": {
-            "answer": 20806,
-            "state": 1023,
-            "candidate": 1201,
-            "affected_candidate": 1202,
-            "state_multiplier": 0
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_state",
-        "pk": 20823,
-        "fields": {
-            "answer": 20806,
-            "state": 1025,
-            "candidate": 1201,
-            "affected_candidate": 1202,
-            "state_multiplier": 0
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_state",
-        "pk": 20824,
-        "fields": {
-            "answer": 20806,
-            "state": 1026,
-            "candidate": 1201,
-            "affected_candidate": 1202,
-            "state_multiplier": 0
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_state",
-        "pk": 20825,
-        "fields": {
-            "answer": 20806,
-            "state": 1027,
-            "candidate": 1201,
-            "affected_candidate": 1202,
-            "state_multiplier": 0
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_state",
-        "pk": 20826,
-        "fields": {
-            "answer": 20806,
-            "state": 1030,
-            "candidate": 1201,
-            "affected_candidate": 1202,
-            "state_multiplier": 0
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_state",
-        "pk": 20827,
-        "fields": {
-            "answer": 20806,
-            "state": 1032,
-            "candidate": 1201,
-            "affected_candidate": 1202,
-            "state_multiplier": 0
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_state",
-        "pk": 20828,
-        "fields": {
-            "answer": 20806,
-            "state": 1033,
-            "candidate": 1201,
-            "affected_candidate": 1202,
-            "state_multiplier": 0
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_state",
-        "pk": 20829,
-        "fields": {
-            "answer": 20806,
-            "state": 1035,
-            "candidate": 1201,
-            "affected_candidate": 1202,
-            "state_multiplier": 0
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_state",
-        "pk": 20830,
-        "fields": {
-            "answer": 20806,
-            "state": 1036,
-            "candidate": 1201,
-            "affected_candidate": 1202,
-            "state_multiplier": 0
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_state",
-        "pk": 20831,
-        "fields": {
-            "answer": 20806,
-            "state": 1040,
-            "candidate": 1201,
-            "affected_candidate": 1202,
-            "state_multiplier": 0
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_state",
-        "pk": 20832,
-        "fields": {
-            "answer": 20806,
-            "state": 1041,
-            "candidate": 1201,
-            "affected_candidate": 1202,
-            "state_multiplier": 0
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_state",
-        "pk": 20833,
-        "fields": {
-            "answer": 20806,
-            "state": 1043,
-            "candidate": 1201,
-            "affected_candidate": 1202,
-            "state_multiplier": 0
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_state",
-        "pk": 20834,
-        "fields": {
-            "answer": 20806,
-            "state": 1048,
-            "candidate": 1201,
-            "affected_candidate": 1202,
-            "state_multiplier": 0
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_state",
-        "pk": 20835,
-        "fields": {
-            "answer": 20806,
-            "state": 1050,
-            "candidate": 1201,
-            "affected_candidate": 1202,
-            "state_multiplier": 0
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_state",
         "pk": 20875,
         "fields": {
             "answer": 5149,
@@ -8959,7 +8697,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 1000,
             "candidate": 1201,
             "affected_candidate": 1201,
-            "state_multiplier": 0.065
+            "state_multiplier": 0.085
         }
     },
     {
@@ -8970,7 +8708,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 1009,
             "candidate": 1201,
             "affected_candidate": 1201,
-            "state_multiplier": 0.075
+            "state_multiplier": 0.085
         }
     },
     {
@@ -9025,7 +8763,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 1045,
             "candidate": 1201,
             "affected_candidate": 1201,
-            "state_multiplier": 0.04
+            "state_multiplier": 0.05
         }
     },
     {
@@ -9036,7 +8774,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 1032,
             "candidate": 1201,
             "affected_candidate": 1201,
-            "state_multiplier": 0.06
+            "state_multiplier": 0.07
         }
     },
     {
@@ -9047,7 +8785,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 1039,
             "candidate": 1201,
             "affected_candidate": 1201,
-            "state_multiplier": 0.05
+            "state_multiplier": 0.06
         }
     },
     {
@@ -9058,7 +8796,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 1008,
             "candidate": 1201,
             "affected_candidate": 1201,
-            "state_multiplier": 0.05
+            "state_multiplier": 0.06
         }
     },
     {
@@ -9081,6 +8819,1205 @@ campaignTrail_temp.answer_score_state_json = [
             "candidate": 1201,
             "affected_candidate": 1201,
             "state_multiplier": -0.1
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21084,
+        "fields": {
+            "answer": 5262,
+            "state": 1047,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.005
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21096,
+        "fields": {
+            "answer": 21036,
+            "state": 1042,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.02
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21097,
+        "fields": {
+            "answer": 20838,
+            "state": 1000,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21098,
+        "fields": {
+            "answer": 20838,
+            "state": 1002,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21099,
+        "fields": {
+            "answer": 20838,
+            "state": 1003,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21100,
+        "fields": {
+            "answer": 20838,
+            "state": 1008,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21101,
+        "fields": {
+            "answer": 20838,
+            "state": 1009,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21102,
+        "fields": {
+            "answer": 20838,
+            "state": 1011,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21103,
+        "fields": {
+            "answer": 20838,
+            "state": 1013,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21104,
+        "fields": {
+            "answer": 20838,
+            "state": 1015,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21105,
+        "fields": {
+            "answer": 20838,
+            "state": 1016,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21106,
+        "fields": {
+            "answer": 20838,
+            "state": 1017,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21107,
+        "fields": {
+            "answer": 20838,
+            "state": 1023,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21108,
+        "fields": {
+            "answer": 20838,
+            "state": 1024,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21109,
+        "fields": {
+            "answer": 20838,
+            "state": 1025,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21110,
+        "fields": {
+            "answer": 20838,
+            "state": 1026,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21111,
+        "fields": {
+            "answer": 20838,
+            "state": 1032,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21112,
+        "fields": {
+            "answer": 20838,
+            "state": 1033,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21113,
+        "fields": {
+            "answer": 20838,
+            "state": 1035,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21114,
+        "fields": {
+            "answer": 20838,
+            "state": 1039,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21115,
+        "fields": {
+            "answer": 20838,
+            "state": 1040,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21116,
+        "fields": {
+            "answer": 20838,
+            "state": 1041,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21117,
+        "fields": {
+            "answer": 20838,
+            "state": 1042,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21118,
+        "fields": {
+            "answer": 20838,
+            "state": 1043,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21119,
+        "fields": {
+            "answer": 20838,
+            "state": 1050,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21120,
+        "fields": {
+            "answer": 20838,
+            "state": 1004,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21121,
+        "fields": {
+            "answer": 20838,
+            "state": 1006,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21122,
+        "fields": {
+            "answer": 20838,
+            "state": 1007,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21123,
+        "fields": {
+            "answer": 20838,
+            "state": 1010,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21124,
+        "fields": {
+            "answer": 20838,
+            "state": 1012,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21125,
+        "fields": {
+            "answer": 20838,
+            "state": 1018,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21126,
+        "fields": {
+            "answer": 20838,
+            "state": 1019,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21127,
+        "fields": {
+            "answer": 20838,
+            "state": 1020,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21128,
+        "fields": {
+            "answer": 20838,
+            "state": 1021,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21129,
+        "fields": {
+            "answer": 20838,
+            "state": 1022,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21130,
+        "fields": {
+            "answer": 20838,
+            "state": 1028,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21131,
+        "fields": {
+            "answer": 20838,
+            "state": 1029,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21132,
+        "fields": {
+            "answer": 20838,
+            "state": 1030,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21133,
+        "fields": {
+            "answer": 20838,
+            "state": 1031,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21134,
+        "fields": {
+            "answer": 20838,
+            "state": 1036,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21135,
+        "fields": {
+            "answer": 20838,
+            "state": 1037,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21136,
+        "fields": {
+            "answer": 20838,
+            "state": 1038,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21137,
+        "fields": {
+            "answer": 20838,
+            "state": 1044,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21138,
+        "fields": {
+            "answer": 20838,
+            "state": 1045,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21139,
+        "fields": {
+            "answer": 20838,
+            "state": 1046,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21140,
+        "fields": {
+            "answer": 20838,
+            "state": 1047,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21141,
+        "fields": {
+            "answer": 20838,
+            "state": 1049,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21142,
+        "fields": {
+            "answer": 20838,
+            "state": 1001,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21143,
+        "fields": {
+            "answer": 20838,
+            "state": 1000,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21144,
+        "fields": {
+            "answer": 20838,
+            "state": 1001,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21145,
+        "fields": {
+            "answer": 20838,
+            "state": 1002,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21146,
+        "fields": {
+            "answer": 20838,
+            "state": 1003,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21147,
+        "fields": {
+            "answer": 20838,
+            "state": 1008,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21148,
+        "fields": {
+            "answer": 20838,
+            "state": 1009,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21149,
+        "fields": {
+            "answer": 20838,
+            "state": 1011,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21150,
+        "fields": {
+            "answer": 20838,
+            "state": 1013,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21151,
+        "fields": {
+            "answer": 20838,
+            "state": 1015,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21152,
+        "fields": {
+            "answer": 20838,
+            "state": 1016,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21153,
+        "fields": {
+            "answer": 20838,
+            "state": 1017,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21154,
+        "fields": {
+            "answer": 20838,
+            "state": 1023,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21155,
+        "fields": {
+            "answer": 20838,
+            "state": 1024,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21156,
+        "fields": {
+            "answer": 20838,
+            "state": 1025,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21157,
+        "fields": {
+            "answer": 20838,
+            "state": 1026,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21158,
+        "fields": {
+            "answer": 20838,
+            "state": 1032,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21159,
+        "fields": {
+            "answer": 20838,
+            "state": 1033,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21160,
+        "fields": {
+            "answer": 20838,
+            "state": 1035,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21161,
+        "fields": {
+            "answer": 20838,
+            "state": 1039,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21162,
+        "fields": {
+            "answer": 20838,
+            "state": 1040,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21163,
+        "fields": {
+            "answer": 20838,
+            "state": 1041,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21164,
+        "fields": {
+            "answer": 20838,
+            "state": 1042,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21165,
+        "fields": {
+            "answer": 20838,
+            "state": 1043,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21166,
+        "fields": {
+            "answer": 20838,
+            "state": 1050,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21167,
+        "fields": {
+            "answer": 20838,
+            "state": 1004,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21168,
+        "fields": {
+            "answer": 20838,
+            "state": 1006,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21169,
+        "fields": {
+            "answer": 20838,
+            "state": 1007,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21170,
+        "fields": {
+            "answer": 20838,
+            "state": 1012,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21171,
+        "fields": {
+            "answer": 20838,
+            "state": 1018,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21172,
+        "fields": {
+            "answer": 20838,
+            "state": 1019,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21173,
+        "fields": {
+            "answer": 20838,
+            "state": 1020,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21174,
+        "fields": {
+            "answer": 20838,
+            "state": 1021,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21175,
+        "fields": {
+            "answer": 20838,
+            "state": 1022,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21176,
+        "fields": {
+            "answer": 20838,
+            "state": 1028,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21177,
+        "fields": {
+            "answer": 20838,
+            "state": 1029,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21178,
+        "fields": {
+            "answer": 20838,
+            "state": 1030,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21179,
+        "fields": {
+            "answer": 20838,
+            "state": 1031,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21180,
+        "fields": {
+            "answer": 20838,
+            "state": 1036,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21181,
+        "fields": {
+            "answer": 20838,
+            "state": 1037,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21182,
+        "fields": {
+            "answer": 20838,
+            "state": 1038,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21183,
+        "fields": {
+            "answer": 20838,
+            "state": 1044,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21184,
+        "fields": {
+            "answer": 20838,
+            "state": 1045,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21185,
+        "fields": {
+            "answer": 20838,
+            "state": 1046,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21186,
+        "fields": {
+            "answer": 20838,
+            "state": 1047,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21187,
+        "fields": {
+            "answer": 20838,
+            "state": 1049,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21188,
+        "fields": {
+            "answer": 20806,
+            "state": 1036,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.015
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21189,
+        "fields": {
+            "answer": 20806,
+            "state": 1046,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.015
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21190,
+        "fields": {
+            "answer": 20806,
+            "state": 1004,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21191,
+        "fields": {
+            "answer": 20806,
+            "state": 1028,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.015
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21192,
+        "fields": {
+            "answer": 20806,
+            "state": 1029,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.015
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21193,
+        "fields": {
+            "answer": 20806,
+            "state": 1012,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.02
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21194,
+        "fields": {
+            "answer": 20806,
+            "state": 1021,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.02
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21195,
+        "fields": {
+            "answer": 20806,
+            "state": 1022,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.02
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21196,
+        "fields": {
+            "answer": 20806,
+            "state": 1037,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.02
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21197,
+        "fields": {
+            "answer": 20806,
+            "state": 1049,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.02
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21198,
+        "fields": {
+            "answer": 20806,
+            "state": 1006,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.015
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21199,
+        "fields": {
+            "answer": 20806,
+            "state": 1018,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.015
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21200,
+        "fields": {
+            "answer": 20806,
+            "state": 1020,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.015
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21201,
+        "fields": {
+            "answer": 20806,
+            "state": 1031,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.015
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21202,
+        "fields": {
+            "answer": 20806,
+            "state": 1038,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.015
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21203,
+        "fields": {
+            "answer": 20806,
+            "state": 1044,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.015
         }
     }
 ];
@@ -9182,7 +10119,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5170,
             "candidate": 1201,
-            "answer_feedback": "Hull doesn't hesitate. He gives a speech about the unemployment crisis and calls a state of emergency in the District. I immediately redirect FEMA money to fund AmWorks. "
+            "answer_feedback": "Hull doesn't hesitate. He's caught right in my spell. The second i need him to act he'll give the speech and will be my vessel "
         }
     },
     {
@@ -9209,7 +10146,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5173,
             "candidate": 1201,
-            "answer_feedback": "This answer has the expected supporters and detractors."
+            "answer_feedback": "The Chinese delegation agrees and despite the fact that I could've asked for me I still feel happy with this, with the Chinese satisfied we have a lot of pressure taken off of me.."
         }
     },
     {
@@ -9218,7 +10155,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5174,
             "candidate": 1201,
-            "answer_feedback": "This is a safe, standard response and your visit makes you look statesmanlike in contrast to Trump."
+            "answer_feedback": "The Chinese were angered at the demands but it quickly became clear that Feng was more important"
         }
     },
     {
@@ -9227,7 +10164,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5175,
             "candidate": 1201,
-            "answer_feedback": "Pundits note the surprisingly strong tone of your speech about ISIS."
+            "answer_feedback": "The Chinese are outraged and leave negotiations immediately. I honestly didn't expect it but at this point i have so many issues that the Chinese are but a minor inconvenience. "
         }
     },
     {
@@ -9281,7 +10218,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5185,
             "candidate": 1201,
-            "answer_feedback": "Petrov is a smart man, he says it's our fault all of this started and that it's up to us to end it."
+            "answer_feedback": "Petrov is a smart man, he says it's our fault all of this started and that it's up to us to end it. Not surprising that he is unwilling to "
         }
     },
     {
@@ -9551,7 +10488,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5212,
             "candidate": 1201,
-            "answer_feedback": "Television commentator Sean Hannity recounts a single, private conversation between himself and Trump in 2003 where Trump said he opposed the war."
+            "answer_feedback": "The delegates start going for Cathy but soon start shifting towards Claire. In the end she receives just enough delegates to win the nomination"
         }
     },
     {
@@ -9560,7 +10497,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5215,
             "candidate": 1201,
-            "answer_feedback": "“Clinton defends Iraq War” is the headline today. Your statement might be factually accurate, but it's out of step with the views of most in your party."
+            "answer_feedback": "Claire is outraged. Durant wins the nomination easily and Claire walks out of the Whitehouse. I didn't expect that but she'll understand soon."
         }
     },
     {
@@ -9641,7 +10578,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 20838,
             "candidate": 1201,
-            "answer_feedback": "Enter feedback text here"
+            "answer_feedback": "Hass gives a surprisingly positive speech towards me but I know when someone is bullshitting for image sake. It's honestly surprising how much I have in common with the Republicans"
         }
     },
     {
@@ -9722,7 +10659,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 20859,
             "candidate": 1201,
-            "answer_feedback": "With this deal I can safely ignore actually making the people like me enough to actually give us money"
+            "answer_feedback": "With this deal I can safely ignore actually making the people like me enough to actually give us money. Feng isn't necessarily a loyal friend but it's clear that we won't have many if any at all."
         }
     },
     {
@@ -9732,6 +10669,33 @@ campaignTrail_temp.answer_feedback_json = [
             "answer": 21036,
             "candidate": 1201,
             "answer_feedback": "Mendoza's acceptance speech is about as interesting as the rest of his career is, not at all. The polls are sent into a shock as the south starts to seem more blue than before however California and other Hispanic states swing hard towards Mendoza"
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 21079,
+        "fields": {
+            "answer": 5262,
+            "candidate": 1201,
+            "answer_feedback": "Hull goes in front of the congress building and announces a state of emergency regarding the D.C Homelessness situation. Immediately I redirect the FEMA funds towards D.C as the lines grow longer day by day."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 21087,
+        "fields": {
+            "answer": 5263,
+            "candidate": 1201,
+            "answer_feedback": "Barney is angry but he doesn't matter. Maybe he'll lose reelection but i couldn't care less, this is my project and right now i need to keep congress happy."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 21215,
+        "fields": {
+            "answer": 21214,
+            "candidate": 1201,
+            "answer_feedback": "He doesn't seem to care which is good for me. If he did I'd be forced to sent him back for nothing. The Chinese and the Republicans would have a field day with me."
         }
     }
 ];
@@ -9783,7 +10747,7 @@ const endingDefs = [
         "endingText": "And there it was. My magnum opus. America reduced to it's knees at the sight of me, that's me and Claire always wanted. And yet it feels awfully calm. The streets are empty for the first time since I took power. Our dream achieved so easily, it feels like the jump from Representative to Vice President was harder than turning this ship around. A Titanic now unsunk. I walk to the window and look down at the street, people there small as rats, they've never been more than a means to an end and yet despite knowing they still fall for it. Every single time.</p>\n<p>The inauguration goes as expected, my power consolidated, two chambers more than loyal to me, and here you are. Waiting like a dog to get my attention, it's pathetic. You truly thought that you had power over me? That your decisions truly mattered? No no, i always did what i wanted, i only made you think you mattered because it entertained me. Did you not learn anything from Zoe Barnes? A loyal sheep is only as important as it's shepherd makes it. And you, my friend, are worth nothing. You have done nothing of worth, have brought nothing of note. Your ",
         "endingImage": "https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Screenshot%202026-11-10%20192557.png",
         "endingHideImage": false,
-        "endingSlidesJson": "[\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 349,\n    \"outcomeCondition\": \"ignore\",\n    \"title\": \"Real Estate\",\n    \"subtitle\": \"\",\n    \"content\": \"And there it was. My magnum opus. America reduced to it's knees at the sight of me, that's me and Claire always wanted. And yet it feels awfully calm. The streets are empty for the first time since I took power. Our dream achieved so easily, it feels like the jump from Representative to Vice President was harder than turning this ship around. A Titanic now unsunk. I walk to the window and look down at the street, people there small as rats, they've never been more than a means to an end and yet despite knowing they still fall for it. Every single time.</p>\\n<p>The inauguration goes as expected, my power consolidated, two chambers more than loyal to me, and here you are. Waiting like a dog to get my attention, it's pathetic. You truly thought that you had power over me? That your decisions truly mattered? No no, i always did what i wanted, i only made you think you mattered because it entertained me. Did you not learn anything from Zoe Barnes? A loyal sheep is only as important as it's shepherd makes it. And you, my friend, are worth nothing. You have done nothing of worth, have brought nothing of note. Your \",\n    \"image\": \"https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Screenshot%202026-11-10%20192557.png\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"not_has\",\n    \"answerConditionAnswer\": \"20806\",\n    \"answerConditionAnswers\": \"20806\",\n    \"audio\": {\n      \"title\": \"More Human Now\",\n      \"artist\": \"Jeff Beal\",\n      \"cover\": \"https://i.ytimg.com/vi/DlIgJVGfDQU/hqdefault.jpg?sqp=-oaymwEnCPYBEIoBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLD1CHR7QE3q6kv1_DTixlK4NEwaHg\",\n      \"url\": \"https://audio.jukehost.co.uk/01a1c802-d4e0-7034-9a7b-40a0caca0f6e\"\n    }\n  },\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 269,\n    \"outcomeCondition\": \"ignore\",\n    \"title\": \"Dunbar's Gamble Succeeds \",\n    \"subtitle\": \"\",\n    \"content\": \"<p>Despite Democrats being underwater in polls for almost 4 years, at times as bad as 18% under the Republicans but ever since she managed to take the nomination away from incumbent President Underwood the democrats have gotten a meteoric comeback in the polls climbing back and have taken the presidency yet again. The Republicans are now left to pick up the piece of an absolute disaster of a campaign, with their scandals and failures they are going to need to find a new direction to take so that they can hope to contest the 2020 election.</p>\\n<p>Heather Dunbar will take the oath of office as the first female President and a very progressive one at that. Her open criticism of corporations and practically calling America Works a Reaganesque program. Dunbar has made a lot of people happy and a lot of donors angry, her calls for minimum wage increases and pro-worker programs have made some believe that her victory will lead directly to a rise of a new progressive wing of the Democratic Party. The few progressive senators and congressmen that have been elected have already announced support for her and her victory. All that's left to see is whether she'll be able to pass anything of note.</p>\",\n    \"image\": \"https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Dunbar%20Ending\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"has\",\n    \"answerConditionAnswer\": \"20806\",\n    \"answerConditionAnswers\": \"20806\"\n  },\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 0,\n    \"outcomeCondition\": \"tie\",\n    \"title\": \"Flipism \",\n    \"subtitle\": \"\",\n    \"content\": \"<p>The people are angry. Nine weeks ago, we had an election in this country, but because two states refused to certify, neither Conway nor myself received the 270 electoral votes required for victory. So they gather here every morning to exercise their magnificent right, guaranteed by the First Amendment, to let their angry voices be heard.</p><p>And so, Thanksgiving, Christmas, and half of January have come and gone, and all three branches of government are in crisis. The Congress is in disarray, the Supreme Court is doubting justice and doomed to deadlock, and the executive branch is without a boss.</p><p> You see, my feeling is, I think the Founding Fathers, they just got tired. And really, can you blame them? I mean, you can't think of everything. Black swans, Murphy's Law. I mean, at a certain point, you just have to sign off and cross your goddamn fingers and hope for the best. Or adopt \\\"flipism,\\\" a pseudo-philosophy of life in which the most important decisions are made by the flipping of a coin. It was first introduced in the Disney comic book Flip Decision - one of my favorites - in which Donald Duck is persuaded by Professor Batty to make all the most important decisions based on the flipping of a coin.\\\"Life is but a gamble. Let flipism guide your ramble.\\\"</p><p>We've had this sort of trouble before. The election of 1800, Jefferson versus Burr. They wound up in a tie. 73 electoral votes each. That was the number required then, and that's when Congress tried to address what the Founding Fathers just couldn't imagine. And, poof, the Twelfth Amendment was born. And it says that if the states don't certify, it's the House that chooses the president and the Senate that chooses the vice president. Now the House is a bit of a mess, but the Senate is rather democratic in how they choose the VP. One person, one vote. But if there's a tie - and this is where Donald Duck comes in - it's resolved by the toss of a coin. A solution that's elegant as hell. But then there's no elegance in modern politics. It's mostly hell.</p><p>The identity of the next President of these United States is once again in the hands of a bunch of self-serving, money-hungry, boot-licking, power-seeking politicians who can be seduced or sucker punched or blackmailed into submission. And all I need is just one more vote than the other guy.</p><p>As you can see, the Founding Fathers didn't plan for this.</p><p>But I did.</p>\",\n    \"image\": \"https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Deadlock%20Ending\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"not_has\",\n    \"answerConditionAnswer\": \"\",\n    \"answerConditionAnswers\": \"\"\n  },\n  {\n    \"variable\": 0,\n    \"operator\": \"<\",\n    \"amount\": 269,\n    \"outcomeCondition\": \"loss\",\n    \"title\": \"Gutted\",\n    \"subtitle\": \"\",\n    \"content\": \"<p>In a shocking turnaround former Conway campaign manager Mark Usher has managed to turn the sinking Republican ship into a victory against the Democrats. Mark Usher was considered as a completely random pick as a compromise ever since the RNC deadlocked due to a huge amount of enthusiasm for the three main Republicans which eventually lead to the deadlock. But that's the story we all know. Who even is Mark Usher? His campaign has shown him to be a moderate Republican, akin to Conway in most aspects however differs from Conway on social issues, not being as conservative as he was.</p>\\n<p>That isn't much to go off of but it gives us a tiny glimpse at what his presidency might look like. For now Usher still remains relatively unknown to most Americans which will almost certainly cause him problems when it comes time for reelection or even the midterms. All we can hope for is that Usher will be a stable President that won't be embroiled in scandal like Walker and Underwood were.</p> \",\n    \"image\": \"https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Usher%20Ending\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"has\",\n    \"answerConditionAnswer\": \"20881\",\n    \"answerConditionAnswers\": \"20881\",\n    \"audio\": {\n      \"title\": \"To be King\",\n      \"artist\": \"Jeff Beal\",\n      \"cover\": \"\",\n      \"url\": \"https://audio.jukehost.co.uk/01a1d81e-7650-709b-a998-a78bb985a50a\"\n    }\n  }\n]",
+        "endingSlidesJson": "[\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 349,\n    \"outcomeCondition\": \"ignore\",\n    \"title\": \"Real Estate\",\n    \"subtitle\": \"\",\n    \"content\": \"And there it was. My magnum opus. America reduced to it's knees at the sight of me, that's me and Claire always wanted. And yet it feels awfully calm. The streets are empty for the first time since I took power. Our dream achieved so easily, it feels like the jump from Representative to Vice President was harder than turning this ship around. A Titanic now unsunk. I walk to the window and look down at the street, people there small as rats, they've never been more than a means to an end and yet despite knowing they still fall for it. Every single time.</p>\\n<p>The inauguration goes as expected, my power consolidated, two chambers more than loyal to me, and here you are. Waiting like a dog to get my attention, it's pathetic. You truly thought that you had power over me? That your decisions truly mattered? No no, i always did what i wanted, i only made you think you mattered because it entertained me. Did you not learn anything from Zoe Barnes? A loyal sheep is only as important as it's shepherd makes it. And you, my friend, are worth nothing. You have done nothing of worth, have brought nothing of note. Your \",\n    \"image\": \"https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Screenshot%202026-11-10%20192557.png\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"not_has\",\n    \"answerConditionAnswer\": \"20806\",\n    \"answerConditionAnswers\": \"20806\",\n    \"audio\": {\n      \"title\": \"More Human Now\",\n      \"artist\": \"Jeff Beal\",\n      \"cover\": \"https://i.ytimg.com/vi/DlIgJVGfDQU/hqdefault.jpg?sqp=-oaymwEnCPYBEIoBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLD1CHR7QE3q6kv1_DTixlK4NEwaHg\",\n      \"url\": \"https://audio.jukehost.co.uk/01a1c802-d4e0-7034-9a7b-40a0caca0f6e\"\n    }\n  },\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 269,\n    \"outcomeCondition\": \"ignore\",\n    \"title\": \"Dunbar's Gamble Succeeds \",\n    \"subtitle\": \"\",\n    \"content\": \"<p>Despite Democrats being underwater in polls for almost 4 years, at times as bad as 18% under the Republicans but ever since she managed to take the nomination away from incumbent President Underwood the democrats have gotten a meteoric comeback in the polls climbing back and have taken the presidency yet again. The Republicans are now left to pick up the piece of an absolute disaster of a campaign, with their scandals and failures they are going to need to find a new direction to take so that they can hope to contest the 2020 election.</p>\\n<p>Heather Dunbar will take the oath of office as the first female President and a very progressive one at that. Her open criticism of corporations and practically calling America Works a Reaganesque program. Dunbar has made a lot of people happy and a lot of donors angry, her calls for minimum wage increases and pro-worker programs have made some believe that her victory will lead directly to a rise of a new progressive wing of the Democratic Party. The few progressive senators and congressmen that have been elected have already announced support for her and her victory. All that's left to see is whether she'll be able to pass anything of note.</p>\",\n    \"image\": \"https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Dunbar%20Ending\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"has\",\n    \"answerConditionAnswer\": \"20806\",\n    \"answerConditionAnswers\": \"20806\"\n  },\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 0,\n    \"outcomeCondition\": \"tie\",\n    \"title\": \"Flipism \",\n    \"subtitle\": \"\",\n    \"content\": \"<p>The people are angry. Nine weeks ago, we had an election in this country, but because two states refused to certify, neither Conway nor myself received the 270 electoral votes required for victory. So they gather here every morning to exercise their magnificent right, guaranteed by the First Amendment, to let their angry voices be heard.</p><p>And so, Thanksgiving, Christmas, and half of January have come and gone, and all three branches of government are in crisis. The Congress is in disarray, the Supreme Court is doubting justice and doomed to deadlock, and the executive branch is without a boss.</p><p> You see, my feeling is, I think the Founding Fathers, they just got tired. And really, can you blame them? I mean, you can't think of everything. Black swans, Murphy's Law. I mean, at a certain point, you just have to sign off and cross your goddamn fingers and hope for the best. Or adopt \\\"flipism,\\\" a pseudo-philosophy of life in which the most important decisions are made by the flipping of a coin. It was first introduced in the Disney comic book Flip Decision - one of my favorites - in which Donald Duck is persuaded by Professor Batty to make all the most important decisions based on the flipping of a coin.\\\"Life is but a gamble. Let flipism guide your ramble.\\\"</p><p>We've had this sort of trouble before. The election of 1800, Jefferson versus Burr. They wound up in a tie. 73 electoral votes each. That was the number required then, and that's when Congress tried to address what the Founding Fathers just couldn't imagine. And, poof, the Twelfth Amendment was born. And it says that if the states don't certify, it's the House that chooses the president and the Senate that chooses the vice president. Now the House is a bit of a mess, but the Senate is rather democratic in how they choose the VP. One person, one vote. But if there's a tie - and this is where Donald Duck comes in - it's resolved by the toss of a coin. A solution that's elegant as hell. But then there's no elegance in modern politics. It's mostly hell.</p><p>The identity of the next President of these United States is once again in the hands of a bunch of self-serving, money-hungry, boot-licking, power-seeking politicians who can be seduced or sucker punched or blackmailed into submission. And all I need is just one more vote than the other guy.</p><p>As you can see, the Founding Fathers didn't plan for this.</p><p>But I did.</p>\",\n    \"image\": \"https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Deadlock%20Ending\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"not_has\",\n    \"answerConditionAnswer\": \"\",\n    \"answerConditionAnswers\": \"\"\n  },\n  {\n    \"variable\": 0,\n    \"operator\": \"<\",\n    \"amount\": 269,\n    \"outcomeCondition\": \"loss\",\n    \"title\": \"Gutted\",\n    \"subtitle\": \"\",\n    \"content\": \"<p>In a shocking turnaround former Conway campaign manager Mark Usher has managed to turn the sinking Republican ship into a victory against the Democrats. Mark Usher was considered as a completely random pick as a compromise ever since the RNC deadlocked due to a huge amount of enthusiasm for the three main Republicans which eventually lead to the deadlock. But that's the story we all know. Who even is Mark Usher? His campaign has shown him to be a moderate Republican, akin to Conway in most aspects however differs from Conway on social issues, not being as conservative as he was.</p>\\n<p>That isn't much to go off of but it gives us a tiny glimpse at what his presidency might look like. For now Usher still remains relatively unknown to most Americans which will almost certainly cause him problems when it comes time for reelection or even the midterms. All we can hope for is that Usher will be a stable President that won't be embroiled in scandal like Walker and Underwood were.</p> \",\n    \"image\": \"https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Usher%20Ending\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"has\",\n    \"answerConditionAnswer\": \"20881\",\n    \"answerConditionAnswers\": \"20881\",\n    \"audio\": {\n      \"title\": \"To be King\",\n      \"artist\": \"Jeff Beal\",\n      \"cover\": \"\",\n      \"url\": \"https://audio.jukehost.co.uk/01a1d81e-7650-709b-a998-a78bb985a50a\"\n    }\n  },\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 0,\n    \"outcomeCondition\": \"ignore\",\n    \"title\": \"Conway wins the Election\",\n    \"subtitle\": \"\",\n    \"content\": \"\",\n    \"image\": \"https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Conway\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"ignore\",\n    \"answerConditionAnswer\": \"\",\n    \"answerConditionAnswers\": \"\"\n  }\n]",
         "audioTitle": "More Human Now",
         "audioArtist": "Jeff Beal",
         "audioCover": "https://i.ytimg.com/vi/DlIgJVGfDQU/hqdefault.jpg?sqp=-oaymwEnCPYBEIoBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLD1CHR7QE3q6kv1_DTixlK4NEwaHg",
@@ -10258,6 +11222,8 @@ endingPicker = (out, totv, aa, quickstats) => {
 campaignTrail_temp.multiple_endings = true;
 
 // CYOA Variables
+var midterms = 0;
+var amworks = 0;
 var primaries = -20;
 var mendoza = 1;
 var haas = 2;
@@ -10426,14 +11392,17 @@ cyoAdventure = function (a) {
     if (ans == 5235 && primaries < 0) {
         questionSwapper(1063, 20805);
     }
-    if (ans == 5144 || ans == 5147 || ans == 20868) {
-        questionSwapper(20842, 20843);
-    }
-    if (ans == 20854 || ans == 5157 || ans == 5174) {
-        questionSwapper(1077, 20886);
-    }
     if (ans == 5224 && conway < 8 && haas < 8 && mendoza < 8) {
         questionSwapper(1067, 20880);
+    }
+    if (midterms == 3) {
+        questionSwapper(20842, 20843);
+    }
+    if (amworks == 4) {
+        questionSwapper(1077, 20886);
+    }
+    if (ans == 5175 || ans == 5145) {
+        questionSwapper(1052, 20845);
     }
 
     // [JETS_CYOA_VARIABLE_EFFECTS_START]
@@ -10453,12 +11422,12 @@ cyoAdventure = function (a) {
     }
 
     // +2 haas
-    if ([5148, 20902, 20867].includes(ans)) {
+    if ([5148, 20867, 5171].includes(ans)) {
         haas += 2;
     }
 
     // +1 mendoza
-    if ([5148, 20846, 20867, 20914, 20868].includes(ans)) {
+    if ([5148, 20846, 20867, 20914, 20868, 5172].includes(ans)) {
         mendoza += 1;
     }
 
@@ -10473,7 +11442,7 @@ cyoAdventure = function (a) {
     }
 
     // -3 primaries
-    if ([20846, 5146].includes(ans)) {
+    if ([20846, 5146, 5175].includes(ans)) {
         primaries -= 3;
     }
 
@@ -10492,28 +11461,18 @@ cyoAdventure = function (a) {
         primaries += 5;
     }
 
-    // -1 boldness
-    if ([20867, 5147, 5172].includes(ans)) {
-        boldness -= 1;
-    }
-
     // -2 primaries
-    if ([20867, 5148, 5145].includes(ans)) {
+    if ([20867, 5148, 5145, 5262].includes(ans)) {
         primaries -= 2;
     }
 
     // +3 primaries
-    if ([20868, 20914, 5157].includes(ans)) {
+    if ([20868, 20914, 5157, 5174].includes(ans)) {
         primaries += 3;
     }
 
-    // +1 boldness
-    if ([20868, 5155, 5170].includes(ans)) {
-        boldness += 1;
-    }
-
     // +2 primaries
-    if ([5147, 5156].includes(ans)) {
+    if ([5147, 5156, 5263, 5173].includes(ans)) {
         primaries += 2;
     }
 
@@ -10527,14 +11486,14 @@ cyoAdventure = function (a) {
         mendoza -= 1;
     }
 
-    // -2 conway
-    if (ans == 20902) {
-        conway -= 2;
+    // -2 haas
+    if ([20902, 20854].includes(ans)) {
+        haas -= 2;
     }
 
-    // +2 boldness
-    if ([5148, 5156, 5157].includes(ans)) {
-        boldness += 2;
+    // +2 conway
+    if ([20902, 5262].includes(ans)) {
+        conway += 2;
     }
 
     // -1 china
@@ -10543,12 +11502,12 @@ cyoAdventure = function (a) {
     }
 
     // +1 china
-    if (ans == 5144) {
+    if ([5144, 5174].includes(ans)) {
         china += 1;
     }
 
     // +2 china
-    if (ans == 5146) {
+    if ([5146, 5173].includes(ans)) {
         china += 2;
     }
 
@@ -10558,7 +11517,7 @@ cyoAdventure = function (a) {
     }
 
     // +3 conway
-    if (ans == 20867) {
+    if ([20867, 5170].includes(ans)) {
         conway += 3;
     }
 
@@ -10567,11 +11526,34 @@ cyoAdventure = function (a) {
         haas += 4;
     }
 
-    // -2 haas
-    if (ans == 20854) {
-        haas -= 2;
+    // -2 conway
+    if (ans == 5263) {
+        conway -= 2;
+    }
+
+    // +1 midterms
+    if ([5147, 5144].includes(ans)) {
+        midterms += 1;
+    }
+
+    // +1 amworks
+    if ([5147, 20854, 5157, 5174, 5173].includes(ans)) {
+        amworks += 1;
+    }
+
+    // -3 china
+    if (ans == 5175) {
+        china -= 3;
     }
     // [JETS_CYOA_VARIABLE_EFFECTS_END]
+
+    swapRules.forEach(rule => {
+  // only check when the answer just picked is part of the rule, so it fires
+  // right when the last required answer is chosen
+  if (rule.answers.includes(Number(ans)) && hasAll(rule.answers)) {
+    swapOnce(...rule.swap);
+  }
+});
     if (ans == 5147) {
 campaignTrail_temp.running_mate_image_url = "https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/286151.webp"
 campaignTrail_temp.running_mate_last_name = 'Blythe'
@@ -10586,6 +11568,16 @@ if (ans == 5149) {
 campaignTrail_temp.running_mate_image_url = "https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/268%20(1).webp"
 campaignTrail_temp.running_mate_last_name = 'Mathews'
 campaignTrail_temp.running_mate_state_id = "1004"
+}
+if (ans == 5212){
+campaignTrail_temp.running_mate_image_url = "https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/268%20(1).webp"
+campaignTrail_temp.running_mate_last_name = 'Underwood'
+campaignTrail_temp.running_mate_state_id = "1042"  
+}
+if (ans == 5215){
+campaignTrail_temp.running_mate_image_url = "https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Cathy"
+campaignTrail_temp.running_mate_last_name = 'Durant'
+campaignTrail_temp.running_mate_state_id = "1017"  
 }
 if (ans == 5235 && primaries < 0) {
     campaignTrail_temp.candidate_image_url = "https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/268.webp"
@@ -10627,12 +11619,6 @@ if (ans == 5224 && china < 0 && ico < 0 && russia < 0) {
     campaignTrail_temp.candidate_json.find(candidate => candidate.pk ==1200).fields.first_name = "Ted"
 campaignTrail_temp.candidate_json.find(candidate => candidate.pk ==1200).fields.last_name = "Brockhart"
 campaignTrail_temp.candidate_json.find(candidate => candidate.pk == 1200).fields.color_hex = "#470404"
-}
-if (ans == 5144 && ans == 5147 && ans == 20868) {
-    questionSwapper(20842,20843)
-}
-if (ans == 5174 && ans == 5157 && ans == 20854) {
-    questionSwapper(1077,20886)
 }
 }
 
@@ -10690,677 +11676,6 @@ function updateFeedback(pkValue, newFeedback) {
 
   if (entry) entry.fields.answer_feedback = newFeedback;
 }
-//#endcode
-
-campaignTrail_temp.jet_data = [{
-    "nicknames": {
-        "1200": "The Republicans",
-        "1201": "Francis Underwood",
-        "1202": "Meaningless Splinters"
-    },
-    "banner_data": {
-        "canName": "Underwood",
-        "canImage": "https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/FrankPresident",
-        "runName": "Vacant",
-        "runImage": "https://imgs.search.brave.com/p2kK4JqSkYikyrk_RxmQ1r0YlGBX8wXzIr-enNBv_PU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/bWlsaXRhcnlwbGFx/dWVzLmNvbS9pbWFn/ZXMvY29tX2hpa2Fz/aG9wL3VwbG9hZC90/aHVtYm5haWxzLzQw/MHg0MDBmL3ZpY2Vf/cHJlc2lkZW50X29m/X3RoZV91bml0ZWRf/c3RhdGVzX29mX2Ft/ZXJpY2Ffc2VhbC5w/bmc",
-        "signColor": "#0000D1",
-        "signBorderColor": "#700016"
-    },
-    "banner_enabled": true,
-    "cyoa_enabled": true,
-    "player_candidate": 1201,
-    "cyoa_variables": {
-        "1788722987557": {
-            "id": 1788722987557,
-            "name": "primaries",
-            "defaultValue": -20
-        },
-        "1788730642781": {
-            "id": 1788730642781,
-            "name": "mendoza",
-            "defaultValue": 1
-        },
-        "1788730648269": {
-            "id": 1788730648269,
-            "name": "haas",
-            "defaultValue": 2
-        },
-        "1788730651134": {
-            "id": 1788730651134,
-            "name": "conway",
-            "defaultValue": 10
-        },
-        "1789510251736": {
-            "id": 1789510251736,
-            "name": "ico",
-            "defaultValue": 0
-        },
-        "1789662323503": {
-            "id": 1789662323503,
-            "name": "china",
-            "defaultValue": 0
-        },
-        "1789847256626": {
-            "id": 1789847256626,
-            "name": "boldness",
-            "defaultValue": 0
-        },
-        "1789847262239": {
-            "id": 1789847262239,
-            "name": "russia",
-            "defaultValue": 0
-        }
-    },
-    "cyoa_variable_effects": {
-        "20805": {
-            "id": 20805,
-            "answer": 5147,
-            "variable": "haas",
-            "operation": "subtract",
-            "amount": 1
-        },
-        "20806": {
-            "id": 20806,
-            "answer": 5147,
-            "variable": "conway",
-            "operation": "add",
-            "amount": 1
-        },
-        "20807": {
-            "id": 20807,
-            "answer": 5148,
-            "variable": "conway",
-            "operation": "subtract",
-            "amount": 3
-        },
-        "20808": {
-            "id": 20808,
-            "answer": 5148,
-            "variable": "haas",
-            "operation": "add",
-            "amount": 2
-        },
-        "20809": {
-            "id": 20809,
-            "answer": 5148,
-            "variable": "mendoza",
-            "operation": "add",
-            "amount": 1
-        },
-        "20810": {
-            "id": 20810,
-            "answer": 5149,
-            "variable": "mendoza",
-            "operation": "add",
-            "amount": 2
-        },
-        "20811": {
-            "id": 20811,
-            "answer": 5149,
-            "variable": "haas",
-            "operation": "add",
-            "amount": 1
-        },
-        "20812": {
-            "id": 20812,
-            "answer": 5149,
-            "variable": "conway",
-            "operation": "subtract",
-            "amount": 3
-        },
-        "20850": {
-            "id": 20850,
-            "answer": 20846,
-            "variable": "primaries",
-            "operation": "subtract",
-            "amount": 3
-        },
-        "20851": {
-            "id": 20851,
-            "answer": 20846,
-            "variable": "mendoza",
-            "operation": "add",
-            "amount": 1
-        },
-        "20852": {
-            "id": 20852,
-            "answer": 20846,
-            "variable": "haas",
-            "operation": "add",
-            "amount": 5
-        },
-        "20855": {
-            "id": 20855,
-            "answer": 20846,
-            "variable": "conway",
-            "operation": "subtract",
-            "amount": 1
-        },
-        "20859": {
-            "id": 20859,
-            "answer": 20854,
-            "variable": "primaries",
-            "operation": "add",
-            "amount": 5
-        },
-        "20863": {
-            "id": 20863,
-            "answer": 5149,
-            "variable": "primaries",
-            "operation": "add",
-            "amount": 5
-        },
-        "20875": {
-            "id": 20875,
-            "answer": 20867,
-            "variable": "boldness",
-            "operation": "subtract",
-            "amount": 1
-        },
-        "20876": {
-            "id": 20876,
-            "answer": 20867,
-            "variable": "primaries",
-            "operation": "subtract",
-            "amount": 2
-        },
-        "20877": {
-            "id": 20877,
-            "answer": 20868,
-            "variable": "primaries",
-            "operation": "add",
-            "amount": 3
-        },
-        "20878": {
-            "id": 20878,
-            "answer": 20868,
-            "variable": "boldness",
-            "operation": "add",
-            "amount": 1
-        },
-        "20879": {
-            "id": 20879,
-            "answer": 5147,
-            "variable": "primaries",
-            "operation": "add",
-            "amount": 2
-        },
-        "20880": {
-            "id": 20880,
-            "answer": 5148,
-            "variable": "primaries",
-            "operation": "subtract",
-            "amount": 2
-        },
-        "20905": {
-            "id": 20905,
-            "answer": 20887,
-            "variable": "primaries",
-            "operation": "add",
-            "amount": 5
-        },
-        "20906": {
-            "id": 20906,
-            "answer": 20887,
-            "variable": "mendoza",
-            "operation": "add",
-            "amount": 5
-        },
-        "20907": {
-            "id": 20907,
-            "answer": 20887,
-            "variable": "haas",
-            "operation": "subtract",
-            "amount": 1
-        },
-        "20908": {
-            "id": 20908,
-            "answer": 20887,
-            "variable": "conway",
-            "operation": "subtract",
-            "amount": 3
-        },
-        "20930": {
-            "id": 20930,
-            "answer": 20902,
-            "variable": "primaries",
-            "operation": "add",
-            "amount": 5
-        },
-        "20931": {
-            "id": 20931,
-            "answer": 20902,
-            "variable": "mendoza",
-            "operation": "subtract",
-            "amount": 1
-        },
-        "20932": {
-            "id": 20932,
-            "answer": 20902,
-            "variable": "haas",
-            "operation": "add",
-            "amount": 2
-        },
-        "20933": {
-            "id": 20933,
-            "answer": 20902,
-            "variable": "conway",
-            "operation": "subtract",
-            "amount": 2
-        },
-        "20994": {
-            "id": 20994,
-            "answer": 5147,
-            "variable": "boldness",
-            "operation": "subtract",
-            "amount": 1
-        },
-        "20995": {
-            "id": 20995,
-            "answer": 5148,
-            "variable": "boldness",
-            "operation": "add",
-            "amount": 2
-        },
-        "20996": {
-            "id": 20996,
-            "answer": 5143,
-            "variable": "china",
-            "operation": "subtract",
-            "amount": 1
-        },
-        "20997": {
-            "id": 20997,
-            "answer": 5144,
-            "variable": "china",
-            "operation": "add",
-            "amount": 1
-        },
-        "20998": {
-            "id": 20998,
-            "answer": 5146,
-            "variable": "china",
-            "operation": "add",
-            "amount": 2
-        },
-        "20999": {
-            "id": 20999,
-            "answer": 5143,
-            "variable": "primaries",
-            "operation": "add",
-            "amount": 1
-        },
-        "21000": {
-            "id": 21000,
-            "answer": 5144,
-            "variable": "primaries",
-            "operation": "add",
-            "amount": 1
-        },
-        "21001": {
-            "id": 21001,
-            "answer": 5145,
-            "variable": "china",
-            "operation": "subtract",
-            "amount": 1
-        },
-        "21002": {
-            "id": 21002,
-            "answer": 5145,
-            "variable": "primaries",
-            "operation": "subtract",
-            "amount": 2
-        },
-        "21003": {
-            "id": 21003,
-            "answer": 5146,
-            "variable": "primaries",
-            "operation": "subtract",
-            "amount": 3
-        },
-        "21004": {
-            "id": 21004,
-            "answer": 20867,
-            "variable": "mendoza",
-            "operation": "add",
-            "amount": 1
-        },
-        "21005": {
-            "id": 21005,
-            "answer": 20867,
-            "variable": "haas",
-            "operation": "add",
-            "amount": 2
-        },
-        "21006": {
-            "id": 21006,
-            "answer": 20867,
-            "variable": "conway",
-            "operation": "add",
-            "amount": 3
-        },
-        "21007": {
-            "id": 21007,
-            "answer": 20914,
-            "variable": "primaries",
-            "operation": "add",
-            "amount": 3
-        },
-        "21008": {
-            "id": 21008,
-            "answer": 20914,
-            "variable": "haas",
-            "operation": "add",
-            "amount": 4
-        },
-        "21009": {
-            "id": 21009,
-            "answer": 20914,
-            "variable": "mendoza",
-            "operation": "add",
-            "amount": 1
-        },
-        "21010": {
-            "id": 21010,
-            "answer": 20914,
-            "variable": "conway",
-            "operation": "subtract",
-            "amount": 3
-        },
-        "21011": {
-            "id": 21011,
-            "answer": 20854,
-            "variable": "haas",
-            "operation": "subtract",
-            "amount": 2
-        },
-        "21012": {
-            "id": 21012,
-            "answer": 20854,
-            "variable": "mendoza",
-            "operation": "add",
-            "amount": 5
-        },
-        "21013": {
-            "id": 21013,
-            "answer": 20854,
-            "variable": "conway",
-            "operation": "subtract",
-            "amount": 3
-        },
-        "21014": {
-            "id": 21014,
-            "answer": 5155,
-            "variable": "boldness",
-            "operation": "add",
-            "amount": 1
-        },
-        "21015": {
-            "id": 21015,
-            "answer": 5155,
-            "variable": "primaries",
-            "operation": "add",
-            "amount": 1
-        },
-        "21018": {
-            "id": 21018,
-            "answer": 5156,
-            "variable": "primaries",
-            "operation": "add",
-            "amount": 2
-        },
-        "21019": {
-            "id": 21019,
-            "answer": 5156,
-            "variable": "boldness",
-            "operation": "add",
-            "amount": 2
-        },
-        "21023": {
-            "id": 21023,
-            "answer": 5157,
-            "variable": "primaries",
-            "operation": "add",
-            "amount": 3
-        },
-        "21024": {
-            "id": 21024,
-            "answer": 5157,
-            "variable": "boldness",
-            "operation": "add",
-            "amount": 2
-        },
-        "21028": {
-            "id": 21028,
-            "answer": 5170,
-            "variable": "boldness",
-            "operation": "add",
-            "amount": 1
-        },
-        "21029": {
-            "id": 21029,
-            "answer": 5172,
-            "variable": "boldness",
-            "operation": "subtract",
-            "amount": 1
-        },
-        "21030": {
-            "id": 21030,
-            "answer": 5170,
-            "variable": "primaries",
-            "operation": "add",
-            "amount": 1
-        },
-        "21031": {
-            "id": 21031,
-            "answer": 5171,
-            "variable": "primaries",
-            "operation": "add",
-            "amount": 1
-        },
-        "21032": {
-            "id": 21032,
-            "answer": 20868,
-            "variable": "mendoza",
-            "operation": "add",
-            "amount": 1
-        },
-        "21033": {
-            "id": 21033,
-            "answer": 20868,
-            "variable": "haas",
-            "operation": "add",
-            "amount": 1
-        },
-        "21034": {
-            "id": 21034,
-            "answer": 20868,
-            "variable": "conway",
-            "operation": "add",
-            "amount": 1
-        }
-    },
-    "cyoa_campaign_data_stats": {
-        "1788736483651": {
-            "id": 1788736483651,
-            "variable": "boldness",
-            "label": "Your Boldness",
-            "showLabel": true,
-            "lowMax": 3,
-            "midMax": 9,
-            "lowText": "You are *being passive*",
-            "midText": "You are *lacking resolve*",
-            "highText": "You are *the man that America needs*"
-        },
-        "1789305742854": {
-            "id": 1789305742854,
-            "variable": "mendoza",
-            "label": "Mendoza's Momentum",
-            "lowMax": 2,
-            "midMax": 5,
-            "lowText": "Mendoza is *struggling.",
-            "midText": "Mendoza is *pushing forward.",
-            "highText": "Mendoza is *a prominent contender."
-        },
-        "1789305762384": {
-            "id": 1789305762384,
-            "variable": "haas",
-            "label": "Haas's Momentum",
-            "lowMax": 2,
-            "midMax": 5,
-            "lowText": "Haas is *irrelevent.",
-            "midText": "Haas is *getting recognition.",
-            "highText": "Haas is *a prominent contender."
-        },
-        "1789305826070": {
-            "id": 1789305826070,
-            "variable": "conway",
-            "label": "Conway's Momentum",
-            "lowMax": 2,
-            "midMax": 5,
-            "lowText": "Conway is *losing momentum.",
-            "midText": "Conway is *strong.",
-            "highText": "Conway is *a prominent contender."
-        },
-        "1789510257979": {
-            "id": 1789510257979,
-            "variable": "ico",
-            "label": "War With ICO",
-            "lowMax": 0,
-            "midMax": 1,
-            "lowText": "-",
-            "midText": "America is at war with ICO",
-            "highText": "a"
-        },
-        "1789662332263": {
-            "id": 1789662332263,
-            "variable": "china",
-            "label": "The Taiwan Strait",
-            "lowMax": -1,
-            "midMax": 1,
-            "lowText": "The Situation with China is Tense",
-            "midText": "The Situation with China is calm",
-            "highText": "China has been passified"
-        },
-        "1789847268733": {
-            "id": 1789847268733,
-            "variable": "primaries",
-            "label": "Primary Polling",
-            "lowMax": -1,
-            "midMax": 0,
-            "lowText": "Heather Dunbar holds a *commanding lead",
-            "midText": "Heather Dunbar holds a *slight lead",
-            "highText": "You hold a *slight lead"
-        },
-        "1789847281461": {
-            "id": 1789847281461,
-            "variable": "russia",
-            "label": "Russian agression",
-            "lowMax": -1,
-            "midMax": 0,
-            "lowText": "Russia is *fanning the flames*",
-            "midText": "Russia is *not making sudden moves*",
-            "highText": "Russia is *completely alone*"
-        }
-    },
-    "campaign_data_style": {
-        "title": "The House of Cards",
-        "width": "320",
-        "tierMid": "#b8ba21",
-        "bg": "#ffffff",
-        "border": "#5c5671",
-        "h3Border": "#ff0000",
-        "text": "#383838"
-    },
-    "cyoa_question_swaps": {
-        "1789511504727": {
-            "id": 1789511504727,
-            "triggers": [
-                5235
-            ],
-            "conditions": [
-                {
-                    "variable": "primaries",
-                    "comparator": "<",
-                    "value": 0
-                }
-            ],
-            "swaps": [
-                {
-                    "pk1": 1063,
-                    "pk2": 20805
-                }
-            ]
-        },
-        "1794355559486": {
-            "id": 1794355559486,
-            "swaps": [
-                null
-            ]
-        },
-        "1794622717961": {
-            "id": 1794622717961,
-            "triggers": [
-                5224
-            ],
-            "conditions": [
-                {
-                    "variable": "conway",
-                    "comparator": "<",
-                    "value": 8
-                },
-                {
-                    "variable": "haas",
-                    "comparator": "<",
-                    "value": 8
-                },
-                {
-                    "variable": "mendoza",
-                    "comparator": "<",
-                    "value": 8
-                }
-            ],
-            "swaps": [
-                {
-                    "pk1": 1067,
-                    "pk2": 20880
-                }
-            ],
-            "conditionOperator": "AND"
-        }
-    },
-    "endings_enabled": true,
-    "ending_data": {
-        "1794356107368": {
-            "id": 1794356107368,
-            "variable": 0,
-            "operator": ">",
-            "amount": 349,
-            "endingTitle": "Real Estate",
-            "endingSubtitle": "",
-            "endingImage": "https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Screenshot%202026-11-10%20192557.png",
-            "endingText": "And there it was. My magnum opus. America reduced to it's knees at the sight of me, that's me and Claire always wanted. And yet it feels awfully calm. The streets are empty for the first time since I took power. Our dream achieved so easily, it feels like the jump from Representative to Vice President was harder than turning this ship around. A Titanic now unsunk. I walk to the window and look down at the street, people there small as rats, they've never been more than a means to an end and yet despite knowing they still fall for it. Every single time.</p>\n<p>The inauguration goes as expected, my power consolidated, two chambers more than loyal to me, and here you are. Waiting like a dog to get my attention, it's pathetic. You truly thought that you had power over me? That your decisions truly mattered? No no, i always did what i wanted, i only made you think you mattered because it entertained me. Did you not learn anything from Zoe Barnes? A loyal sheep is only as important as it's shepherd makes it. And you, my friend, are worth nothing. You have done nothing of worth, have brought nothing of note. Your ",
-            "endingSlidesJson": "[\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 349,\n    \"outcomeCondition\": \"ignore\",\n    \"title\": \"Real Estate\",\n    \"subtitle\": \"\",\n    \"content\": \"And there it was. My magnum opus. America reduced to it's knees at the sight of me, that's me and Claire always wanted. And yet it feels awfully calm. The streets are empty for the first time since I took power. Our dream achieved so easily, it feels like the jump from Representative to Vice President was harder than turning this ship around. A Titanic now unsunk. I walk to the window and look down at the street, people there small as rats, they've never been more than a means to an end and yet despite knowing they still fall for it. Every single time.</p>\\n<p>The inauguration goes as expected, my power consolidated, two chambers more than loyal to me, and here you are. Waiting like a dog to get my attention, it's pathetic. You truly thought that you had power over me? That your decisions truly mattered? No no, i always did what i wanted, i only made you think you mattered because it entertained me. Did you not learn anything from Zoe Barnes? A loyal sheep is only as important as it's shepherd makes it. And you, my friend, are worth nothing. You have done nothing of worth, have brought nothing of note. Your \",\n    \"image\": \"https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Screenshot%202026-11-10%20192557.png\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"not_has\",\n    \"answerConditionAnswer\": \"20806\",\n    \"answerConditionAnswers\": \"20806\",\n    \"audio\": {\n      \"title\": \"More Human Now\",\n      \"artist\": \"Jeff Beal\",\n      \"cover\": \"https://i.ytimg.com/vi/DlIgJVGfDQU/hqdefault.jpg?sqp=-oaymwEnCPYBEIoBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLD1CHR7QE3q6kv1_DTixlK4NEwaHg\",\n      \"url\": \"https://audio.jukehost.co.uk/01a1c802-d4e0-7034-9a7b-40a0caca0f6e\"\n    }\n  },\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 269,\n    \"outcomeCondition\": \"ignore\",\n    \"title\": \"Dunbar's Gamble Succeeds \",\n    \"subtitle\": \"\",\n    \"content\": \"<p>Despite Democrats being underwater in polls for almost 4 years, at times as bad as 18% under the Republicans but ever since she managed to take the nomination away from incumbent President Underwood the democrats have gotten a meteoric comeback in the polls climbing back and have taken the presidency yet again. The Republicans are now left to pick up the piece of an absolute disaster of a campaign, with their scandals and failures they are going to need to find a new direction to take so that they can hope to contest the 2020 election.</p>\\n<p>Heather Dunbar will take the oath of office as the first female President and a very progressive one at that. Her open criticism of corporations and practically calling America Works a Reaganesque program. Dunbar has made a lot of people happy and a lot of donors angry, her calls for minimum wage increases and pro-worker programs have made some believe that her victory will lead directly to a rise of a new progressive wing of the Democratic Party. The few progressive senators and congressmen that have been elected have already announced support for her and her victory. All that's left to see is whether she'll be able to pass anything of note.</p>\",\n    \"image\": \"https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Dunbar%20Ending\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"has\",\n    \"answerConditionAnswer\": \"20806\",\n    \"answerConditionAnswers\": \"20806\"\n  },\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 0,\n    \"outcomeCondition\": \"tie\",\n    \"title\": \"Flipism \",\n    \"subtitle\": \"\",\n    \"content\": \"<p>The people are angry. Nine weeks ago, we had an election in this country, but because two states refused to certify, neither Conway nor myself received the 270 electoral votes required for victory. So they gather here every morning to exercise their magnificent right, guaranteed by the First Amendment, to let their angry voices be heard.</p><p>And so, Thanksgiving, Christmas, and half of January have come and gone, and all three branches of government are in crisis. The Congress is in disarray, the Supreme Court is doubting justice and doomed to deadlock, and the executive branch is without a boss.</p><p> You see, my feeling is, I think the Founding Fathers, they just got tired. And really, can you blame them? I mean, you can't think of everything. Black swans, Murphy's Law. I mean, at a certain point, you just have to sign off and cross your goddamn fingers and hope for the best. Or adopt \\\"flipism,\\\" a pseudo-philosophy of life in which the most important decisions are made by the flipping of a coin. It was first introduced in the Disney comic book Flip Decision - one of my favorites - in which Donald Duck is persuaded by Professor Batty to make all the most important decisions based on the flipping of a coin.\\\"Life is but a gamble. Let flipism guide your ramble.\\\"</p><p>We've had this sort of trouble before. The election of 1800, Jefferson versus Burr. They wound up in a tie. 73 electoral votes each. That was the number required then, and that's when Congress tried to address what the Founding Fathers just couldn't imagine. And, poof, the Twelfth Amendment was born. And it says that if the states don't certify, it's the House that chooses the president and the Senate that chooses the vice president. Now the House is a bit of a mess, but the Senate is rather democratic in how they choose the VP. One person, one vote. But if there's a tie - and this is where Donald Duck comes in - it's resolved by the toss of a coin. A solution that's elegant as hell. But then there's no elegance in modern politics. It's mostly hell.</p><p>The identity of the next President of these United States is once again in the hands of a bunch of self-serving, money-hungry, boot-licking, power-seeking politicians who can be seduced or sucker punched or blackmailed into submission. And all I need is just one more vote than the other guy.</p><p>As you can see, the Founding Fathers didn't plan for this.</p><p>But I did.</p>\",\n    \"image\": \"https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Deadlock%20Ending\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"not_has\",\n    \"answerConditionAnswer\": \"\",\n    \"answerConditionAnswers\": \"\"\n  },\n  {\n    \"variable\": 0,\n    \"operator\": \"<\",\n    \"amount\": 269,\n    \"outcomeCondition\": \"loss\",\n    \"title\": \"Gutted\",\n    \"subtitle\": \"\",\n    \"content\": \"<p>In a shocking turnaround former Conway campaign manager Mark Usher has managed to turn the sinking Republican ship into a victory against the Democrats. Mark Usher was considered as a completely random pick as a compromise ever since the RNC deadlocked due to a huge amount of enthusiasm for the three main Republicans which eventually lead to the deadlock. But that's the story we all know. Who even is Mark Usher? His campaign has shown him to be a moderate Republican, akin to Conway in most aspects however differs from Conway on social issues, not being as conservative as he was.</p>\\n<p>That isn't much to go off of but it gives us a tiny glimpse at what his presidency might look like. For now Usher still remains relatively unknown to most Americans which will almost certainly cause him problems when it comes time for reelection or even the midterms. All we can hope for is that Usher will be a stable President that won't be embroiled in scandal like Walker and Underwood were.</p> \",\n    \"image\": \"https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Usher%20Ending\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"has\",\n    \"answerConditionAnswer\": \"20881\",\n    \"answerConditionAnswers\": \"20881\",\n    \"audio\": {\n      \"title\": \"To be King\",\n      \"artist\": \"Jeff Beal\",\n      \"cover\": \"\",\n      \"url\": \"https://audio.jukehost.co.uk/01a1d81e-7650-709b-a998-a78bb985a50a\"\n    }\n  }\n]",
-            "audioTitle": "More Human Now",
-            "audioArtist": "Jeff Beal",
-            "audioCover": "https://i.ytimg.com/vi/DlIgJVGfDQU/hqdefault.jpg?sqp=-oaymwEnCPYBEIoBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLD1CHR7QE3q6kv1_DTixlK4NEwaHg",
-            "audioUrl": "https://audio.jukehost.co.uk/01a1c802-d4e0-7034-9a7b-40a0caca0f6e",
-            "endingAccentColor": "#11299e",
-            "endingBackgroundColor": "#ffffff",
-            "endingTextColor": "#000000",
-            "variableConditionOperator": "AND",
-            "outcomeCondition": "ignore",
-            "answerConditionType": "not_has",
-            "answerConditionAnswer": "20806",
-            "answerConditionAnswers": "20806",
-            "variableConditionName": "",
-            "variableConditionValue": "",
-            "endingMode": "simple"
-        }
-    }
-}
-]
-
 
 const stats = [
     {
@@ -11377,30 +11692,43 @@ const stats = [
         ]
     },
     {
-        getValue: () => boldness,
-        before: "you are ",
+        getValue: () => china,
+        before: "China is ",
         after: ".",
         tiers: [
-            [-8, "being passive", "#db0e0e"],
-            [-6, "weak", "#bb3232"],
-            [-3, "underperforming your ambition", "#bf6060"],
+            [-2, "outraged", "#db0e0e"],
+            [-2, "leaving negotiations", "#bb3232"],
+            [-1, "not listening", "#bf6060"],
             [0, "mundane", "#d4b54e"],
-            [3, "emboldened", "#93bf60"],
-            [6, "letting your ambition grow", "#478f39"],
-            [Infinity, "lost in power", "#245c1f"]
+            [1, "faltering", "#93bf60"],
+            [2, "weak", "#478f39"],
+            [Infinity, "passified", "#245c1f"]
         ]
     },
     {
-        getValue: () => haas,
-        before: "You have been ",
-        after: " on the global stage.",
+        getValue: () => russia,
+        before: "Russia is ",
+        after: ".",
         tiers: [
-            [-2, "dovish, relatively speaking", "#58bfb5"],
-            [0, "pragmatic", "#58bfa0"],
-            [2, "interventionist", "#58bf64"],
-            [4, "a strongman", "#88bf58"],
-            [6, "a neoconservative", "#b0bf58"],
-            [Infinity, "a warmonger", "#bfa758"]
+            [-2, "stronger than America", "#490606"],
+            [-1, "in a strong position", "#b91c11"],
+            [0, "as always", "#bfbd58"],
+            [1, "losing credability", "#88bf58"],
+            [2, "isolated", "#40a72b"],
+            [Infinity, "completly alone", "#0dc72c"]
+        ]
+    },
+    {
+        getValue: () => ico,
+        before: "America ",
+        after: "ICO.",
+        tiers: [
+            [-2, "has failed at beating", "#2c0202"],
+            [-1, "is at war", "#b81818"],
+            [0, "is in a standstill with", "#c0c4c1"],
+            [1, "is weak with", "#88bf58"],
+            [2, "a neoconservative", "#b0bf58"],
+            [Infinity, "has dealt with", "#17b83f"]
         ]
     }
 ];
@@ -11429,7 +11757,7 @@ function leadingDemocrat() {
         if (conway >= 8 && (conway > haas && conway > mendoza ))
             return "William Conway";
 
-        if (haas >= 8 && (haas > conway && conway > mendoza ))
+        if (haas >= 8 && (haas > conway && haas > mendoza ))
             return "Curtis Haas";
 
         if (mendoza >= 8 && (mendoza > conway && mendoza > haas ))
@@ -11597,3 +11925,808 @@ function updateTracker() {
 
 addTrackerStyles();
 setInterval(updateTracker, 100);
+
+function hasAll(ids) {
+  const given = (campaignTrail_temp.player_answers || []).map(Number);
+  return ids.every(id => given.includes(id));
+}
+
+const _swapsDone = new Set();
+function swapOnce(a, b) {
+  const key = a + "-" + b;
+  if (_swapsDone.has(key)) return;
+  if (questionSwapper(a, b)) _swapsDone.add(key);
+}
+
+const swapRules = [
+  { answers: [5144, 5147, 20868],        swap: [20842, 20843] },
+  { answers: [20854, 5147, 5157, 5174],  swap: [1077, 20886] }
+];
+//#endcode
+
+campaignTrail_temp.jet_data = [{
+    "nicknames": {
+        "1200": "The Republicans",
+        "1201": "Francis Underwood",
+        "1202": "Meaningless Splinters"
+    },
+    "banner_data": {
+        "canName": "Underwood",
+        "canImage": "https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/FrankPresident",
+        "runName": "Vacant",
+        "runImage": "https://imgs.search.brave.com/p2kK4JqSkYikyrk_RxmQ1r0YlGBX8wXzIr-enNBv_PU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/bWlsaXRhcnlwbGFx/dWVzLmNvbS9pbWFn/ZXMvY29tX2hpa2Fz/aG9wL3VwbG9hZC90/aHVtYm5haWxzLzQw/MHg0MDBmL3ZpY2Vf/cHJlc2lkZW50X29m/X3RoZV91bml0ZWRf/c3RhdGVzX29mX2Ft/ZXJpY2Ffc2VhbC5w/bmc",
+        "signColor": "#0000D1",
+        "signBorderColor": "#700016"
+    },
+    "banner_enabled": true,
+    "cyoa_enabled": true,
+    "player_candidate": 1201,
+    "cyoa_variables": {
+        "1788722987557": {
+            "id": 1788722987557,
+            "name": "primaries",
+            "defaultValue": -20
+        },
+        "1788730642781": {
+            "id": 1788730642781,
+            "name": "mendoza",
+            "defaultValue": 1
+        },
+        "1788730648269": {
+            "id": 1788730648269,
+            "name": "haas",
+            "defaultValue": 2
+        },
+        "1788730651134": {
+            "id": 1788730651134,
+            "name": "conway",
+            "defaultValue": 10
+        },
+        "1789510251736": {
+            "id": 1789510251736,
+            "name": "ico",
+            "defaultValue": 0
+        },
+        "1789662323503": {
+            "id": 1789662323503,
+            "name": "china",
+            "defaultValue": 0
+        },
+        "1789847262239": {
+            "id": 1789847262239,
+            "name": "russia",
+            "defaultValue": 0
+        },
+        "1795809141223": {
+            "id": 1795809141223,
+            "name": "midterms",
+            "defaultValue": 0
+        },
+        "1795809150254": {
+            "id": 1795809150254,
+            "name": "amworks",
+            "defaultValue": 0
+        }
+    },
+    "cyoa_variable_effects": {
+        "20805": {
+            "id": 20805,
+            "answer": 5147,
+            "variable": "haas",
+            "operation": "subtract",
+            "amount": 1
+        },
+        "20806": {
+            "id": 20806,
+            "answer": 5147,
+            "variable": "conway",
+            "operation": "add",
+            "amount": 1
+        },
+        "20807": {
+            "id": 20807,
+            "answer": 5148,
+            "variable": "conway",
+            "operation": "subtract",
+            "amount": 3
+        },
+        "20808": {
+            "id": 20808,
+            "answer": 5148,
+            "variable": "haas",
+            "operation": "add",
+            "amount": 2
+        },
+        "20809": {
+            "id": 20809,
+            "answer": 5148,
+            "variable": "mendoza",
+            "operation": "add",
+            "amount": 1
+        },
+        "20810": {
+            "id": 20810,
+            "answer": 5149,
+            "variable": "mendoza",
+            "operation": "add",
+            "amount": 2
+        },
+        "20811": {
+            "id": 20811,
+            "answer": 5149,
+            "variable": "haas",
+            "operation": "add",
+            "amount": 1
+        },
+        "20812": {
+            "id": 20812,
+            "answer": 5149,
+            "variable": "conway",
+            "operation": "subtract",
+            "amount": 3
+        },
+        "20850": {
+            "id": 20850,
+            "answer": 20846,
+            "variable": "primaries",
+            "operation": "subtract",
+            "amount": 3
+        },
+        "20851": {
+            "id": 20851,
+            "answer": 20846,
+            "variable": "mendoza",
+            "operation": "add",
+            "amount": 1
+        },
+        "20852": {
+            "id": 20852,
+            "answer": 20846,
+            "variable": "haas",
+            "operation": "add",
+            "amount": 5
+        },
+        "20855": {
+            "id": 20855,
+            "answer": 20846,
+            "variable": "conway",
+            "operation": "subtract",
+            "amount": 1
+        },
+        "20859": {
+            "id": 20859,
+            "answer": 20854,
+            "variable": "primaries",
+            "operation": "add",
+            "amount": 5
+        },
+        "20863": {
+            "id": 20863,
+            "answer": 5149,
+            "variable": "primaries",
+            "operation": "add",
+            "amount": 5
+        },
+        "20876": {
+            "id": 20876,
+            "answer": 20867,
+            "variable": "primaries",
+            "operation": "subtract",
+            "amount": 2
+        },
+        "20877": {
+            "id": 20877,
+            "answer": 20868,
+            "variable": "primaries",
+            "operation": "add",
+            "amount": 3
+        },
+        "20879": {
+            "id": 20879,
+            "answer": 5147,
+            "variable": "primaries",
+            "operation": "add",
+            "amount": 2
+        },
+        "20880": {
+            "id": 20880,
+            "answer": 5148,
+            "variable": "primaries",
+            "operation": "subtract",
+            "amount": 2
+        },
+        "20905": {
+            "id": 20905,
+            "answer": 20887,
+            "variable": "primaries",
+            "operation": "add",
+            "amount": 5
+        },
+        "20906": {
+            "id": 20906,
+            "answer": 20887,
+            "variable": "mendoza",
+            "operation": "add",
+            "amount": 5
+        },
+        "20907": {
+            "id": 20907,
+            "answer": 20887,
+            "variable": "haas",
+            "operation": "subtract",
+            "amount": 1
+        },
+        "20908": {
+            "id": 20908,
+            "answer": 20887,
+            "variable": "conway",
+            "operation": "subtract",
+            "amount": 3
+        },
+        "20930": {
+            "id": 20930,
+            "answer": 20902,
+            "variable": "primaries",
+            "operation": "add",
+            "amount": 5
+        },
+        "20931": {
+            "id": 20931,
+            "answer": 20902,
+            "variable": "mendoza",
+            "operation": "subtract",
+            "amount": 1
+        },
+        "20932": {
+            "id": 20932,
+            "answer": 20902,
+            "variable": "haas",
+            "operation": "subtract",
+            "amount": 2
+        },
+        "20933": {
+            "id": 20933,
+            "answer": 20902,
+            "variable": "conway",
+            "operation": "add",
+            "amount": 2
+        },
+        "20996": {
+            "id": 20996,
+            "answer": 5143,
+            "variable": "china",
+            "operation": "subtract",
+            "amount": 1
+        },
+        "20997": {
+            "id": 20997,
+            "answer": 5144,
+            "variable": "china",
+            "operation": "add",
+            "amount": 1
+        },
+        "20998": {
+            "id": 20998,
+            "answer": 5146,
+            "variable": "china",
+            "operation": "add",
+            "amount": 2
+        },
+        "20999": {
+            "id": 20999,
+            "answer": 5143,
+            "variable": "primaries",
+            "operation": "add",
+            "amount": 1
+        },
+        "21000": {
+            "id": 21000,
+            "answer": 5144,
+            "variable": "primaries",
+            "operation": "add",
+            "amount": 1
+        },
+        "21001": {
+            "id": 21001,
+            "answer": 5145,
+            "variable": "china",
+            "operation": "subtract",
+            "amount": 1
+        },
+        "21002": {
+            "id": 21002,
+            "answer": 5145,
+            "variable": "primaries",
+            "operation": "subtract",
+            "amount": 2
+        },
+        "21003": {
+            "id": 21003,
+            "answer": 5146,
+            "variable": "primaries",
+            "operation": "subtract",
+            "amount": 3
+        },
+        "21004": {
+            "id": 21004,
+            "answer": 20867,
+            "variable": "mendoza",
+            "operation": "add",
+            "amount": 1
+        },
+        "21005": {
+            "id": 21005,
+            "answer": 20867,
+            "variable": "haas",
+            "operation": "add",
+            "amount": 2
+        },
+        "21006": {
+            "id": 21006,
+            "answer": 20867,
+            "variable": "conway",
+            "operation": "add",
+            "amount": 3
+        },
+        "21007": {
+            "id": 21007,
+            "answer": 20914,
+            "variable": "primaries",
+            "operation": "add",
+            "amount": 3
+        },
+        "21008": {
+            "id": 21008,
+            "answer": 20914,
+            "variable": "haas",
+            "operation": "add",
+            "amount": 4
+        },
+        "21009": {
+            "id": 21009,
+            "answer": 20914,
+            "variable": "mendoza",
+            "operation": "add",
+            "amount": 1
+        },
+        "21010": {
+            "id": 21010,
+            "answer": 20914,
+            "variable": "conway",
+            "operation": "subtract",
+            "amount": 3
+        },
+        "21011": {
+            "id": 21011,
+            "answer": 20854,
+            "variable": "haas",
+            "operation": "subtract",
+            "amount": 2
+        },
+        "21012": {
+            "id": 21012,
+            "answer": 20854,
+            "variable": "mendoza",
+            "operation": "add",
+            "amount": 5
+        },
+        "21013": {
+            "id": 21013,
+            "answer": 20854,
+            "variable": "conway",
+            "operation": "subtract",
+            "amount": 3
+        },
+        "21015": {
+            "id": 21015,
+            "answer": 5155,
+            "variable": "primaries",
+            "operation": "add",
+            "amount": 1
+        },
+        "21018": {
+            "id": 21018,
+            "answer": 5156,
+            "variable": "primaries",
+            "operation": "add",
+            "amount": 2
+        },
+        "21023": {
+            "id": 21023,
+            "answer": 5157,
+            "variable": "primaries",
+            "operation": "add",
+            "amount": 3
+        },
+        "21030": {
+            "id": 21030,
+            "answer": 5170,
+            "variable": "primaries",
+            "operation": "add",
+            "amount": 1
+        },
+        "21031": {
+            "id": 21031,
+            "answer": 5171,
+            "variable": "primaries",
+            "operation": "add",
+            "amount": 1
+        },
+        "21032": {
+            "id": 21032,
+            "answer": 20868,
+            "variable": "mendoza",
+            "operation": "add",
+            "amount": 1
+        },
+        "21033": {
+            "id": 21033,
+            "answer": 20868,
+            "variable": "haas",
+            "operation": "add",
+            "amount": 1
+        },
+        "21034": {
+            "id": 21034,
+            "answer": 20868,
+            "variable": "conway",
+            "operation": "add",
+            "amount": 1
+        },
+        "21080": {
+            "id": 21080,
+            "answer": 5170,
+            "variable": "conway",
+            "operation": "add",
+            "amount": 3
+        },
+        "21081": {
+            "id": 21081,
+            "answer": 5171,
+            "variable": "haas",
+            "operation": "add",
+            "amount": 2
+        },
+        "21082": {
+            "id": 21082,
+            "answer": 5172,
+            "variable": "mendoza",
+            "operation": "add",
+            "amount": 1
+        },
+        "21085": {
+            "id": 21085,
+            "answer": 5262,
+            "variable": "primaries",
+            "operation": "subtract",
+            "amount": 2
+        },
+        "21086": {
+            "id": 21086,
+            "answer": 5262,
+            "variable": "conway",
+            "operation": "add",
+            "amount": 2
+        },
+        "21088": {
+            "id": 21088,
+            "answer": 5263,
+            "variable": "primaries",
+            "operation": "add",
+            "amount": 2
+        },
+        "21089": {
+            "id": 21089,
+            "answer": 5263,
+            "variable": "conway",
+            "operation": "subtract",
+            "amount": 2
+        },
+        "21090": {
+            "id": 21090,
+            "answer": 5147,
+            "variable": "midterms",
+            "operation": "add",
+            "amount": 1
+        },
+        "21091": {
+            "id": 21091,
+            "answer": 5147,
+            "variable": "amworks",
+            "operation": "add",
+            "amount": 1
+        },
+        "21092": {
+            "id": 21092,
+            "answer": 5144,
+            "variable": "midterms",
+            "operation": "add",
+            "amount": 1
+        },
+        "21093": {
+            "id": 21093,
+            "answer": 20854,
+            "variable": "amworks",
+            "operation": "add",
+            "amount": 1
+        },
+        "21094": {
+            "id": 21094,
+            "answer": 5157,
+            "variable": "amworks",
+            "operation": "add",
+            "amount": 1
+        },
+        "21095": {
+            "id": 21095,
+            "answer": 5174,
+            "variable": "amworks",
+            "operation": "add",
+            "amount": 1
+        },
+        "21204": {
+            "id": 21204,
+            "answer": 5174,
+            "variable": "primaries",
+            "operation": "add",
+            "amount": 3
+        },
+        "21206": {
+            "id": 21206,
+            "answer": 5174,
+            "variable": "china",
+            "operation": "add",
+            "amount": 1
+        },
+        "21207": {
+            "id": 21207,
+            "answer": 5173,
+            "variable": "amworks",
+            "operation": "add",
+            "amount": 1
+        },
+        "21208": {
+            "id": 21208,
+            "answer": 5173,
+            "variable": "primaries",
+            "operation": "add",
+            "amount": 2
+        },
+        "21209": {
+            "id": 21209,
+            "answer": 5173,
+            "variable": "china",
+            "operation": "add",
+            "amount": 2
+        },
+        "21210": {
+            "id": 21210,
+            "answer": 5175,
+            "variable": "china",
+            "operation": "subtract",
+            "amount": 3
+        },
+        "21211": {
+            "id": 21211,
+            "answer": 5175,
+            "variable": "primaries",
+            "operation": "subtract",
+            "amount": 3
+        }
+    },
+    "cyoa_campaign_data_stats": {
+        "1789305742854": {
+            "id": 1789305742854,
+            "variable": "mendoza",
+            "label": "Mendoza's Momentum",
+            "lowMax": 2,
+            "midMax": 5,
+            "lowText": "Mendoza is *struggling.",
+            "midText": "Mendoza is *pushing forward.",
+            "highText": "Mendoza is *a prominent contender."
+        },
+        "1789305762384": {
+            "id": 1789305762384,
+            "variable": "haas",
+            "label": "Haas's Momentum",
+            "lowMax": 2,
+            "midMax": 5,
+            "lowText": "Haas is *irrelevent.",
+            "midText": "Haas is *getting recognition.",
+            "highText": "Haas is *a prominent contender."
+        },
+        "1789305826070": {
+            "id": 1789305826070,
+            "variable": "conway",
+            "label": "Conway's Momentum",
+            "lowMax": 2,
+            "midMax": 5,
+            "lowText": "Conway is *losing momentum.",
+            "midText": "Conway is *strong.",
+            "highText": "Conway is *a prominent contender."
+        },
+        "1789510257979": {
+            "id": 1789510257979,
+            "variable": "ico",
+            "label": "War With ICO",
+            "lowMax": 0,
+            "midMax": 1,
+            "lowText": "-",
+            "midText": "America is at war with ICO",
+            "highText": "a"
+        },
+        "1789662332263": {
+            "id": 1789662332263,
+            "variable": "china",
+            "label": "The Taiwan Strait",
+            "lowMax": -1,
+            "midMax": 1,
+            "lowText": "The Situation with China is Tense",
+            "midText": "The Situation with China is calm",
+            "highText": "China has been passified"
+        },
+        "1789847268733": {
+            "id": 1789847268733,
+            "variable": "primaries",
+            "label": "Primary Polling",
+            "lowMax": -1,
+            "midMax": 0,
+            "lowText": "Heather Dunbar holds a *commanding lead",
+            "midText": "Heather Dunbar holds a *slight lead",
+            "highText": "You hold a *slight lead"
+        },
+        "1789847281461": {
+            "id": 1789847281461,
+            "variable": "russia",
+            "label": "Russian agression",
+            "lowMax": -1,
+            "midMax": 0,
+            "lowText": "Russia is *fanning the flames*",
+            "midText": "Russia is *not making sudden moves*",
+            "highText": "Russia is *completely alone*"
+        }
+    },
+    "campaign_data_style": {
+        "title": "The House of Cards",
+        "width": "320",
+        "tierMid": "#b8ba21",
+        "bg": "#ffffff",
+        "border": "#5c5671",
+        "h3Border": "#ff0000",
+        "text": "#383838"
+    },
+    "cyoa_question_swaps": {
+        "1789511504727": {
+            "id": 1789511504727,
+            "triggers": [
+                5235
+            ],
+            "conditions": [
+                {
+                    "variable": "primaries",
+                    "comparator": "<",
+                    "value": 0
+                }
+            ],
+            "swaps": [
+                {
+                    "pk1": 1063,
+                    "pk2": 20805
+                }
+            ]
+        },
+        "1794355559486": {
+            "id": 1794355559486,
+            "swaps": [
+                null
+            ]
+        },
+        "1794622717961": {
+            "id": 1794622717961,
+            "triggers": [
+                5224
+            ],
+            "conditions": [
+                {
+                    "variable": "conway",
+                    "comparator": "<",
+                    "value": 8
+                },
+                {
+                    "variable": "haas",
+                    "comparator": "<",
+                    "value": 8
+                },
+                {
+                    "variable": "mendoza",
+                    "comparator": "<",
+                    "value": 8
+                }
+            ],
+            "swaps": [
+                {
+                    "pk1": 1067,
+                    "pk2": 20880
+                }
+            ],
+            "conditionOperator": "AND"
+        },
+        "1795214480705": {
+            "id": 1795214480705,
+            "swaps": [
+                {
+                    "pk1": 20842,
+                    "pk2": 20843
+                }
+            ],
+            "conditions": [
+                {
+                    "variable": "midterms",
+                    "comparator": "==",
+                    "value": 3
+                }
+            ]
+        },
+        "1795214698033": {
+            "id": 1795214698033,
+            "swaps": [
+                {
+                    "pk1": 1077,
+                    "pk2": 20886
+                }
+            ],
+            "conditions": [
+                {
+                    "variable": "amworks",
+                    "comparator": "==",
+                    "value": 4
+                }
+            ]
+        },
+        "1795925676568": {
+            "id": 1795925676568,
+            "triggers": [
+                5175,
+                5145
+            ],
+            "swaps": [
+                {
+                    "pk1": 1052,
+                    "pk2": 20845
+                }
+            ]
+        }
+    },
+    "endings_enabled": true,
+    "ending_data": {
+        "1794356107368": {
+            "id": 1794356107368,
+            "variable": 0,
+            "operator": ">",
+            "amount": 349,
+            "endingTitle": "Real Estate",
+            "endingSubtitle": "",
+            "endingImage": "https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Screenshot%202026-11-10%20192557.png",
+            "endingText": "And there it was. My magnum opus. America reduced to it's knees at the sight of me, that's me and Claire always wanted. And yet it feels awfully calm. The streets are empty for the first time since I took power. Our dream achieved so easily, it feels like the jump from Representative to Vice President was harder than turning this ship around. A Titanic now unsunk. I walk to the window and look down at the street, people there small as rats, they've never been more than a means to an end and yet despite knowing they still fall for it. Every single time.</p>\n<p>The inauguration goes as expected, my power consolidated, two chambers more than loyal to me, and here you are. Waiting like a dog to get my attention, it's pathetic. You truly thought that you had power over me? That your decisions truly mattered? No no, i always did what i wanted, i only made you think you mattered because it entertained me. Did you not learn anything from Zoe Barnes? A loyal sheep is only as important as it's shepherd makes it. And you, my friend, are worth nothing. You have done nothing of worth, have brought nothing of note. Your ",
+            "endingSlidesJson": "[\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 349,\n    \"outcomeCondition\": \"ignore\",\n    \"title\": \"Real Estate\",\n    \"subtitle\": \"\",\n    \"content\": \"And there it was. My magnum opus. America reduced to it's knees at the sight of me, that's me and Claire always wanted. And yet it feels awfully calm. The streets are empty for the first time since I took power. Our dream achieved so easily, it feels like the jump from Representative to Vice President was harder than turning this ship around. A Titanic now unsunk. I walk to the window and look down at the street, people there small as rats, they've never been more than a means to an end and yet despite knowing they still fall for it. Every single time.</p>\\n<p>The inauguration goes as expected, my power consolidated, two chambers more than loyal to me, and here you are. Waiting like a dog to get my attention, it's pathetic. You truly thought that you had power over me? That your decisions truly mattered? No no, i always did what i wanted, i only made you think you mattered because it entertained me. Did you not learn anything from Zoe Barnes? A loyal sheep is only as important as it's shepherd makes it. And you, my friend, are worth nothing. You have done nothing of worth, have brought nothing of note. Your \",\n    \"image\": \"https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Screenshot%202026-11-10%20192557.png\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"not_has\",\n    \"answerConditionAnswer\": \"20806\",\n    \"answerConditionAnswers\": \"20806\",\n    \"audio\": {\n      \"title\": \"More Human Now\",\n      \"artist\": \"Jeff Beal\",\n      \"cover\": \"https://i.ytimg.com/vi/DlIgJVGfDQU/hqdefault.jpg?sqp=-oaymwEnCPYBEIoBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLD1CHR7QE3q6kv1_DTixlK4NEwaHg\",\n      \"url\": \"https://audio.jukehost.co.uk/01a1c802-d4e0-7034-9a7b-40a0caca0f6e\"\n    }\n  },\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 269,\n    \"outcomeCondition\": \"ignore\",\n    \"title\": \"Dunbar's Gamble Succeeds \",\n    \"subtitle\": \"\",\n    \"content\": \"<p>Despite Democrats being underwater in polls for almost 4 years, at times as bad as 18% under the Republicans but ever since she managed to take the nomination away from incumbent President Underwood the democrats have gotten a meteoric comeback in the polls climbing back and have taken the presidency yet again. The Republicans are now left to pick up the piece of an absolute disaster of a campaign, with their scandals and failures they are going to need to find a new direction to take so that they can hope to contest the 2020 election.</p>\\n<p>Heather Dunbar will take the oath of office as the first female President and a very progressive one at that. Her open criticism of corporations and practically calling America Works a Reaganesque program. Dunbar has made a lot of people happy and a lot of donors angry, her calls for minimum wage increases and pro-worker programs have made some believe that her victory will lead directly to a rise of a new progressive wing of the Democratic Party. The few progressive senators and congressmen that have been elected have already announced support for her and her victory. All that's left to see is whether she'll be able to pass anything of note.</p>\",\n    \"image\": \"https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Dunbar%20Ending\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"has\",\n    \"answerConditionAnswer\": \"20806\",\n    \"answerConditionAnswers\": \"20806\"\n  },\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 0,\n    \"outcomeCondition\": \"tie\",\n    \"title\": \"Flipism \",\n    \"subtitle\": \"\",\n    \"content\": \"<p>The people are angry. Nine weeks ago, we had an election in this country, but because two states refused to certify, neither Conway nor myself received the 270 electoral votes required for victory. So they gather here every morning to exercise their magnificent right, guaranteed by the First Amendment, to let their angry voices be heard.</p><p>And so, Thanksgiving, Christmas, and half of January have come and gone, and all three branches of government are in crisis. The Congress is in disarray, the Supreme Court is doubting justice and doomed to deadlock, and the executive branch is without a boss.</p><p> You see, my feeling is, I think the Founding Fathers, they just got tired. And really, can you blame them? I mean, you can't think of everything. Black swans, Murphy's Law. I mean, at a certain point, you just have to sign off and cross your goddamn fingers and hope for the best. Or adopt \\\"flipism,\\\" a pseudo-philosophy of life in which the most important decisions are made by the flipping of a coin. It was first introduced in the Disney comic book Flip Decision - one of my favorites - in which Donald Duck is persuaded by Professor Batty to make all the most important decisions based on the flipping of a coin.\\\"Life is but a gamble. Let flipism guide your ramble.\\\"</p><p>We've had this sort of trouble before. The election of 1800, Jefferson versus Burr. They wound up in a tie. 73 electoral votes each. That was the number required then, and that's when Congress tried to address what the Founding Fathers just couldn't imagine. And, poof, the Twelfth Amendment was born. And it says that if the states don't certify, it's the House that chooses the president and the Senate that chooses the vice president. Now the House is a bit of a mess, but the Senate is rather democratic in how they choose the VP. One person, one vote. But if there's a tie - and this is where Donald Duck comes in - it's resolved by the toss of a coin. A solution that's elegant as hell. But then there's no elegance in modern politics. It's mostly hell.</p><p>The identity of the next President of these United States is once again in the hands of a bunch of self-serving, money-hungry, boot-licking, power-seeking politicians who can be seduced or sucker punched or blackmailed into submission. And all I need is just one more vote than the other guy.</p><p>As you can see, the Founding Fathers didn't plan for this.</p><p>But I did.</p>\",\n    \"image\": \"https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Deadlock%20Ending\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"not_has\",\n    \"answerConditionAnswer\": \"\",\n    \"answerConditionAnswers\": \"\"\n  },\n  {\n    \"variable\": 0,\n    \"operator\": \"<\",\n    \"amount\": 269,\n    \"outcomeCondition\": \"loss\",\n    \"title\": \"Gutted\",\n    \"subtitle\": \"\",\n    \"content\": \"<p>In a shocking turnaround former Conway campaign manager Mark Usher has managed to turn the sinking Republican ship into a victory against the Democrats. Mark Usher was considered as a completely random pick as a compromise ever since the RNC deadlocked due to a huge amount of enthusiasm for the three main Republicans which eventually lead to the deadlock. But that's the story we all know. Who even is Mark Usher? His campaign has shown him to be a moderate Republican, akin to Conway in most aspects however differs from Conway on social issues, not being as conservative as he was.</p>\\n<p>That isn't much to go off of but it gives us a tiny glimpse at what his presidency might look like. For now Usher still remains relatively unknown to most Americans which will almost certainly cause him problems when it comes time for reelection or even the midterms. All we can hope for is that Usher will be a stable President that won't be embroiled in scandal like Walker and Underwood were.</p> \",\n    \"image\": \"https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Usher%20Ending\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"has\",\n    \"answerConditionAnswer\": \"20881\",\n    \"answerConditionAnswers\": \"20881\",\n    \"audio\": {\n      \"title\": \"To be King\",\n      \"artist\": \"Jeff Beal\",\n      \"cover\": \"\",\n      \"url\": \"https://audio.jukehost.co.uk/01a1d81e-7650-709b-a998-a78bb985a50a\"\n    }\n  },\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 0,\n    \"outcomeCondition\": \"ignore\",\n    \"title\": \"Conway wins the Election\",\n    \"subtitle\": \"\",\n    \"content\": \"\",\n    \"image\": \"https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Conway\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"ignore\",\n    \"answerConditionAnswer\": \"\",\n    \"answerConditionAnswers\": \"\"\n  }\n]",
+            "audioTitle": "More Human Now",
+            "audioArtist": "Jeff Beal",
+            "audioCover": "https://i.ytimg.com/vi/DlIgJVGfDQU/hqdefault.jpg?sqp=-oaymwEnCPYBEIoBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLD1CHR7QE3q6kv1_DTixlK4NEwaHg",
+            "audioUrl": "https://audio.jukehost.co.uk/01a1c802-d4e0-7034-9a7b-40a0caca0f6e",
+            "endingAccentColor": "#11299e",
+            "endingBackgroundColor": "#ffffff",
+            "endingTextColor": "#000000",
+            "variableConditionOperator": "AND",
+            "outcomeCondition": "ignore",
+            "answerConditionType": "not_has",
+            "answerConditionAnswer": "20806",
+            "answerConditionAnswers": "20806",
+            "variableConditionName": "",
+            "variableConditionValue": "",
+            "endingMode": "simple"
+        }
+    }
+}
+]
+
+
