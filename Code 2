@@ -4401,7 +4401,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1201,
             "state": 1001,
-            "state_multiplier": 0.56
+            "state_multiplier": 0.64
         }
     },
     {
@@ -4536,7 +4536,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1201,
             "state": 1016,
-            "state_multiplier": 0.56
+            "state_multiplier": 0.6
         }
     },
     {
@@ -4761,7 +4761,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1201,
             "state": 1041,
-            "state_multiplier": 0.48
+            "state_multiplier": 0.64
         }
     },
     {
@@ -6174,7 +6174,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 20887,
             "candidate": 1201,
             "affected_candidate": 1201,
-            "global_multiplier": 0.02
+            "global_multiplier": 0.03
         }
     },
     {
@@ -6184,7 +6184,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 20902,
             "candidate": 1201,
             "affected_candidate": 1201,
-            "global_multiplier": 0.02
+            "global_multiplier": 0.03
         }
     },
     {
@@ -6194,7 +6194,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 20914,
             "candidate": 1201,
             "affected_candidate": 1201,
-            "global_multiplier": 0.02
+            "global_multiplier": 0.03
         }
     },
     {
@@ -8279,7 +8279,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 1041,
             "candidate": 1201,
             "affected_candidate": 1201,
-            "state_multiplier": 0.3
+            "state_multiplier": 0.25
         }
     },
     {
@@ -8345,7 +8345,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 1004,
             "candidate": 1201,
             "affected_candidate": 1201,
-            "state_multiplier": 0.05
+            "state_multiplier": 0.075
         }
     },
     {
@@ -8356,7 +8356,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 1012,
             "candidate": 1201,
             "affected_candidate": 1201,
-            "state_multiplier": 0.05
+            "state_multiplier": 0.075
         }
     },
     {
@@ -8367,7 +8367,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 1016,
             "candidate": 1201,
             "affected_candidate": 1201,
-            "state_multiplier": 0.05
+            "state_multiplier": 0.075
         }
     },
     {
@@ -8378,7 +8378,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 1027,
             "candidate": 1201,
             "affected_candidate": 1201,
-            "state_multiplier": 0.05
+            "state_multiplier": 0.075
         }
     },
     {
@@ -8422,7 +8422,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 1002,
             "candidate": 1201,
             "affected_candidate": 1201,
-            "state_multiplier": 0.1
+            "state_multiplier": 0.2
         }
     },
     {
@@ -8433,7 +8433,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 1005,
             "candidate": 1201,
             "affected_candidate": 1201,
-            "state_multiplier": 0.1
+            "state_multiplier": 0.2
         }
     },
     {
@@ -8455,7 +8455,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 1015,
             "candidate": 1201,
             "affected_candidate": 1201,
-            "state_multiplier": 0.1
+            "state_multiplier": 0.2
         }
     },
     {
@@ -8477,7 +8477,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 1027,
             "candidate": 1201,
             "affected_candidate": 1201,
-            "state_multiplier": 0.1
+            "state_multiplier": 0.2
         }
     },
     {
@@ -8488,7 +8488,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 1030,
             "candidate": 1201,
             "affected_candidate": 1201,
-            "state_multiplier": 0.1
+            "state_multiplier": 0.2
         }
     },
     {
@@ -8499,7 +8499,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 1035,
             "candidate": 1201,
             "affected_candidate": 1201,
-            "state_multiplier": 0.25
+            "state_multiplier": 0.3
         }
     },
     {
@@ -11546,7 +11546,6 @@ cyoAdventure = function (a) {
         china -= 3;
     }
     // [JETS_CYOA_VARIABLE_EFFECTS_END]
-
     swapRules.forEach(rule => {
   // only check when the answer just picked is part of the rule, so it fires
   // right when the last required answer is chosen
@@ -11572,12 +11571,12 @@ campaignTrail_temp.running_mate_state_id = "1004"
 if (ans == 5212){
 campaignTrail_temp.running_mate_image_url = "https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/268%20(1).webp"
 campaignTrail_temp.running_mate_last_name = 'Underwood'
-campaignTrail_temp.running_mate_state_id = "1042"  
+campaignTrail_temp.running_mate_state_id = "1042"
 }
 if (ans == 5215){
 campaignTrail_temp.running_mate_image_url = "https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Cathy"
 campaignTrail_temp.running_mate_last_name = 'Durant'
-campaignTrail_temp.running_mate_state_id = "1017"  
+campaignTrail_temp.running_mate_state_id = "1017"
 }
 if (ans == 5235 && primaries < 0) {
     campaignTrail_temp.candidate_image_url = "https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/268.webp"
@@ -12728,5 +12727,4 @@ campaignTrail_temp.jet_data = [{
     }
 }
 ]
-
 
