@@ -73,7 +73,7 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 1065,
         "fields": {
-            "description": "Do you have plans to emphasize a path to universal health care in your campaign?"
+            "description": "Ever since the situation in the Middle East escalated, I've been trying, almost embarrassingly so, to get Victor Petrov to come to negotiations about the Jordan Valley. It's probably one of the most important regions of the world and with Israel being the only democracy in the entire region. We already have a ton of problems in the world and this can't be another big one."
         }
     },
     {
@@ -138,7 +138,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1067,
         "fields": {
             "priority": -6,
-            "description": "As expected, William Conway has won the Republican nomination, he is clearly dominating the polls and all of the country is expecting a landslide victory against me. Conway isn't invincible however. He has been the presumptive nominee for months now and thus has exposed him to many scandals. All that's left is too decide what strategy I should use to fight against him."
+            "description": "As expected, William Conway has won the Republican nomination, he is clearly dominating the polls and all of the country is expecting a landslide victory against me. Conway isn't invincible however. He has been the presumptive nominee for months now and thus has exposed him to many scandals. All that's left is too decide what strategy I should use to fight against him. Maybe I could attack him "
         }
     },
     {
@@ -623,7 +623,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5227,
         "fields": {
             "question": 1067,
-            "description": "Conway is clearly a strong candidate. All we need to do is "
+            "description": "Conway is clearly a strong candidate. All we need to do is focus on dismantling his record. A Republican in New York can't be too popular with his constituents."
         }
     },
     {
@@ -4401,7 +4401,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1201,
             "state": 1001,
-            "state_multiplier": 0.64
+            "state_multiplier": 0.56
         }
     },
     {
@@ -4536,7 +4536,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1201,
             "state": 1016,
-            "state_multiplier": 0.6
+            "state_multiplier": 0.56
         }
     },
     {
@@ -4761,7 +4761,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1201,
             "state": 1041,
-            "state_multiplier": 0.64
+            "state_multiplier": 0.48
         }
     },
     {
@@ -4779,7 +4779,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1201,
             "state": 1043,
-            "state_multiplier": 0.19
+            "state_multiplier": 0.31
         }
     },
     {
@@ -5889,16 +5889,6 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 3323,
-        "fields": {
-            "answer": 5227,
-            "candidate": 1201,
-            "affected_candidate": 1201,
-            "global_multiplier": -0.005
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
         "pk": 3324,
         "fields": {
             "answer": 5233,
@@ -6174,7 +6164,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 20887,
             "candidate": 1201,
             "affected_candidate": 1201,
-            "global_multiplier": 0.03
+            "global_multiplier": 0.02
         }
     },
     {
@@ -6184,7 +6174,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 20902,
             "candidate": 1201,
             "affected_candidate": 1201,
-            "global_multiplier": 0.03
+            "global_multiplier": 0.02
         }
     },
     {
@@ -6194,7 +6184,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 20914,
             "candidate": 1201,
             "affected_candidate": 1201,
-            "global_multiplier": 0.03
+            "global_multiplier": 0.02
         }
     },
     {
@@ -6322,6 +6312,16 @@ campaignTrail_temp.answer_score_global_json = [
         "pk": 21213,
         "fields": {
             "answer": 5175,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "global_multiplier": 0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 21218,
+        "fields": {
+            "answer": 5227,
             "candidate": 1201,
             "affected_candidate": 1200,
             "global_multiplier": 0.01
@@ -8279,7 +8279,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 1041,
             "candidate": 1201,
             "affected_candidate": 1201,
-            "state_multiplier": 0.25
+            "state_multiplier": 0.3
         }
     },
     {
@@ -8345,7 +8345,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 1004,
             "candidate": 1201,
             "affected_candidate": 1201,
-            "state_multiplier": 0.075
+            "state_multiplier": 0.05
         }
     },
     {
@@ -8356,7 +8356,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 1012,
             "candidate": 1201,
             "affected_candidate": 1201,
-            "state_multiplier": 0.075
+            "state_multiplier": 0.05
         }
     },
     {
@@ -8367,7 +8367,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 1016,
             "candidate": 1201,
             "affected_candidate": 1201,
-            "state_multiplier": 0.075
+            "state_multiplier": 0.05
         }
     },
     {
@@ -8378,7 +8378,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 1027,
             "candidate": 1201,
             "affected_candidate": 1201,
-            "state_multiplier": 0.075
+            "state_multiplier": 0.05
         }
     },
     {
@@ -8422,7 +8422,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 1002,
             "candidate": 1201,
             "affected_candidate": 1201,
-            "state_multiplier": 0.2
+            "state_multiplier": 0.1
         }
     },
     {
@@ -8433,7 +8433,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 1005,
             "candidate": 1201,
             "affected_candidate": 1201,
-            "state_multiplier": 0.2
+            "state_multiplier": 0.1
         }
     },
     {
@@ -8455,7 +8455,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 1015,
             "candidate": 1201,
             "affected_candidate": 1201,
-            "state_multiplier": 0.2
+            "state_multiplier": 0.1
         }
     },
     {
@@ -8477,7 +8477,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 1027,
             "candidate": 1201,
             "affected_candidate": 1201,
-            "state_multiplier": 0.2
+            "state_multiplier": 0.1
         }
     },
     {
@@ -8488,7 +8488,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 1030,
             "candidate": 1201,
             "affected_candidate": 1201,
-            "state_multiplier": 0.2
+            "state_multiplier": 0.1
         }
     },
     {
@@ -8499,7 +8499,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 1035,
             "candidate": 1201,
             "affected_candidate": 1201,
-            "state_multiplier": 0.3
+            "state_multiplier": 0.25
         }
     },
     {
@@ -10019,6 +10019,17 @@ campaignTrail_temp.answer_score_state_json = [
             "affected_candidate": 1201,
             "state_multiplier": 0.015
         }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21217,
+        "fields": {
+            "answer": 5227,
+            "state": 1031,
+            "candidate": 1201,
+            "affected_candidate": 1200,
+            "state_multiplier": 0.015
+        }
     }
 ];
 
@@ -10308,7 +10319,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5227,
             "candidate": 1201,
-            "answer_feedback": "Unfortunately, an ill-timed health issue has cost you several days of appearances during a critical part of the campaign."
+            "answer_feedback": "Unfortunately for me he is. Conway is very well regarded in New York and has made the state significantly redder than it usually might be, on the national stage a Liberal Republican with party backing might be the worst enemy I could've faced, he's almost the polar opposite of me. "
         }
     },
     {
@@ -11222,6 +11233,7 @@ endingPicker = (out, totv, aa, quickstats) => {
 campaignTrail_temp.multiple_endings = true;
 
 // CYOA Variables
+var corruption = 0;
 var midterms = 0;
 var amworks = 0;
 var primaries = -20;
@@ -12004,6 +12016,11 @@ campaignTrail_temp.jet_data = [{
         "1795809150254": {
             "id": 1795809150254,
             "name": "amworks",
+            "defaultValue": 0
+        },
+        "1796088891584": {
+            "id": 1796088891584,
+            "name": "corruption",
             "defaultValue": 0
         }
     },
