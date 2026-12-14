@@ -50,13 +50,6 @@ campaignTrail_temp.questions_json = [
     },
     {
         "model": "campaign_trail.question",
-        "pk": 1055,
-        "fields": {
-            "description": "Well, no rest for the wicked is there? The Jordan Valley has been a thorn in every world leader's ass ever since decolonization. The region has been marred by instability and I honestly lack the care to focus on it. Russia seemingly does care which means we can't ignore it any longer. The Valley has been a hotbed of conflict for decades and it seems like with ICO now in the region too, tensions are even higher. An attack by ICO has destroyed the remnants of stability in the Middle East and has removed any and all effectiveness of the peacekeeping mission. All that's left is to call President Petrov and to negotiate terms of intervention."
-        }
-    },
-    {
-        "model": "campaign_trail.question",
         "pk": 1052,
         "fields": {
             "description": "The Chinese have finally come to their senses. With their delegation arriving to Washington the terms of Feng's return have been finalized and we will get a massive win. China has been the biggest thorn in America's side for decades but they decided to strike right when Walker was weakest. I'm grateful for that because now I'm the one who's negotiating and now I can rip them off for the return of Feng."
@@ -78,30 +71,9 @@ campaignTrail_temp.questions_json = [
     },
     {
         "model": "campaign_trail.question",
-        "pk": 1065,
-        "fields": {
-            "description": "Ever since the situation in the Middle East escalated, I've been trying, almost embarrassingly so, to get Victor Petrov to come to negotiations about the Jordan Valley. It's probably one of the most important regions of the world and with Israel being the only democracy in the entire region. We already have a ton of problems in the world and this can't be another big one. My hope now is that Petrov understands my ideology and decides we can work together to have a shared victory. If not I have other avenues to go down, obviously, but I'd rather have the easy path. He has agreed to come to the White house to negotiate. It's certain that nothing will come of these negotiations but it will most likely lay the groundwork for future negotiations."
-        }
-    },
-    {
-        "model": "campaign_trail.question",
         "pk": 1057,
         "fields": {
             "description": "Doug has been in the hospital for a few months but he has been hard at work it seems. He came to my office today and told me that a man named Lucas Goodwin has been investigating me and the circumstances around Zoe Barne's death. Doug is worried that even an allegation will hurt us horrifically but I know that all the evidence he might even think of getting is circumstantial at best. I made sure that it couldn't be traced to me in any way. In this case I could be more cautious but I don't think it's necessary."
-        }
-    },
-    {
-        "model": "campaign_trail.question",
-        "pk": 1053,
-        "fields": {
-            "description": "Petrov has agreed to meet again, this time in the Jordan Valley itself. He brought me here to give me his final proposal. I expected maybe a military pullback in Europe or something similar but no. I'll grant it to him, he's bold, he demanded i fire Claire as U.N ambassador for a joint peacekeeping force, otherwise his army won't let a single American soldier or civilian into the valley. Claire has worked hard for the position she fills right now, all that can be lost with just my word."
-        }
-    },
-    {
-        "model": "campaign_trail.question",
-        "pk": 1060,
-        "fields": {
-            "description": "General Brockhart and General Braegher have been very hawkish on ICO since the beginning of their whole ordeal however they never had any justification to demand attacks against them. Now they've gotten their dream scenario. Another ICO attack on friendly soil has triggered question on potentially trigger article 5 of NATO. Obviously i won't go this far but we will retaliate. All that's left is for me to determine how far we want to go. Brockhart is hoping for a more aggressive approach meanwhile Braegher is more lenient."
         }
     },
     {
@@ -113,9 +85,23 @@ campaignTrail_temp.questions_json = [
     },
     {
         "model": "campaign_trail.question",
+        "pk": 1055,
+        "fields": {
+            "description": "Well, no rest for the wicked is there? The Jordan Valley has been a thorn in every world leader's ass ever since decolonization. The region has been marred by instability and I honestly lack the care to focus on it. Russia seemingly does care which means we can't ignore it any longer. The Valley has been a hotbed of conflict for decades and it seems like with ICO now in the region too, tensions are even higher. An attack by an IED killed eight Russian soldiers holding out on Route 90 in the valley. Petrov is quite understandably pissed however his refusal to allow U.N investigators is surprising to say the least. We need to make him let us help him. Claire has been very insistent that she believes it was a false flag attack and has requested us to push for a black ops mission in the Valley"
+        }
+    },
+    {
+        "model": "campaign_trail.question",
         "pk": 21350,
         "fields": {
-            "description": "For the last few months Heather Dunbar has run free to criticize and attack us on any and all things we do. Now that I've announced my candidacy we are able to attack her right back. Our administration is now "
+            "description": "For the last few months Heather Dunbar has been running practically unopposed, our plan to have Jackie run against her failed and Dunbar was able to attack my administration on basically everything. With my announcement I'm finally able to attack her back, the primaries will be brutal if she doesn't let up and with the situation in the Jordan Valley it will only get even worse. "
+        }
+    },
+    {
+        "model": "campaign_trail.question",
+        "pk": 1053,
+        "fields": {
+            "description": "Ever since the situation in the Middle East escalated, I've been trying, almost embarrassingly so, to get Victor Petrov to agree to start negotiations about the Jordan Valley and with Israel instituting a No-Fly zone it has gotten even less likely. We already have a ton of problems in the world and this can't be another big one. My hope now is that Petrov understands my ideology and decides we can work together to have a shared victory. If not I have other avenues to go down, obviously, but I'd rather have the easy path. With him deciding to go to the Jordan Valley we have a neutral area to negotiate. . It's almost certain that nothing will come of these negotiations but it will most likely lay the groundwork for future negotiations. When we met he had a few simple demands, missile withdrawals from Poland and the removal of the peacekeeping mission from the Jordan Valley but then he made a crazy demand. "
         }
     },
     {
@@ -158,6 +144,13 @@ campaignTrail_temp.questions_json = [
         "pk": 21348,
         "fields": {
             "description": "put description here"
+        }
+    },
+    {
+        "model": "campaign_trail.question",
+        "pk": 1060,
+        "fields": {
+            "description": "General Brockhart and General Braegher have been very hawkish on ICO since the beginning of their whole ordeal however they never had any justification to demand attacks against them. Now they've gotten their dream scenario. Another ICO attack on friendly soil has triggered question on potentially trigger article 5 of NATO. Obviously i won't go this far but we will retaliate. All that's left is for me to determine how far we want to go. Brockhart is hoping for a more aggressive approach meanwhile Braegher is more lenient."
         }
     },
     {
@@ -538,7 +531,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5184,
         "fields": {
             "question": 1055,
-            "description": "Mr. Petrov, we are both inclined to respond to these attacks and i think this will be a great opportunity to show to the world that we are willing to achieve peace. This can be a great opportunity for us to fix our reputations."
+            "description": "Claire, I need you to be absolutely certain of this. A black ops mission being unsuccessful will be like a death blow to any possible negotiations. If you can assure me that they did I'll send in the corps."
         }
     },
     {
@@ -546,7 +539,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5185,
         "fields": {
             "question": 1055,
-            "description": "Mr. President, the situation is not favorable for either of us, we need to work together to fix this. Our nations need to come together and finally bring stability to those poor souls. "
+            "description": "Claire, you know that i value your opinion but this is too radical of a decision to make. We barely know anything and rushing into something like this is going to be a mistake. Let me figure out what happened first then I'll agree"
         }
     },
     {
@@ -611,30 +604,6 @@ campaignTrail_temp.answers_json = [
         "fields": {
             "question": 1063,
             "description": "Claire is a good person, she knows what she wants but in this case i don't think it's the best thing we can do right now. She'll understand that keeping our power is more important than the nomination. We can always do it later."
-        }
-    },
-    {
-        "model": "campaign_trail.answer",
-        "pk": 5220,
-        "fields": {
-            "question": 1065,
-            "description": "Mr. Petrov, we need to be honest, our countries are hated. However we are the only ones with the power to bring lasting peace in the middle east. We need to put our differences aside and work on bring a lasting solution to those people. If we work together and establish a joint peacekeeping force we can work together and usher in a new era of prosperity."
-        }
-    },
-    {
-        "model": "campaign_trail.answer",
-        "pk": 5221,
-        "fields": {
-            "question": 1065,
-            "description": "The world is a dangerous place Mr. President, we can work to make it less so. The entire world will benefit and it can be seen as a way for you and Russia to be brought back to the world order. Your people would prosper if we make a joint peacekeeping force in exchange for Russia being brought back into the world economy and international organisations"
-        }
-    },
-    {
-        "model": "campaign_trail.answer",
-        "pk": 5222,
-        "fields": {
-            "question": 1065,
-            "description": "Victor, this is a very dangerous situation, we need to make sure that we work together. This situation is a diplomatic crisis and you need to be willing to negotiate. We need to bring a joint peacekeeping force, and we need to agree on how to deal with the situation in the middle-east."
         }
     },
     {
@@ -1027,6 +996,86 @@ campaignTrail_temp.answers_json = [
         "fields": {
             "question": 21343,
             "description": "This is a horrible, horrible attack. Despite our clear differences I cannot express how angry I am at this needless attack against Conway. We support Brockhart, Conway and their families and we will suspend our campaign. I pray for Conway's quick recovery and hope that we will be able to move past this quickly."
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 21356,
+        "fields": {
+            "question": 21350,
+            "description": "Mrs. Dunbar is running as a progressive while being party of a wealthy family. Her parents founded Dunbar Armored Cars and  yet she pretends that she's a fighter for the common people. She's no different than those who she preaches against. She says she doesn't get Super PAC money and yet gets all her money from the equivalent."
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 21358,
+        "fields": {
+            "question": 21350,
+            "description": "Heather Dunbar has had a long career in law but she now expects us to believe that she's ready to get into a business she has no experience in. How can we expect her to lead a nation when all she has done for the last year is try to dismantle every part of it?"
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 21363,
+        "fields": {
+            "question": 21350,
+            "description": "Dunbar is running for one of the most difficult jobs in the world. She talks about her experience but she doesn't talk about my experience in government. I have been a Representative, the majority whip of the House and I've been both President and Vice-President but she doesn't tell you about that because if she did you'd know just how inexperienced she is."
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 21385,
+        "fields": {
+            "question": 21352,
+            "description": "New answer option"
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 21386,
+        "fields": {
+            "question": 21353,
+            "description": "New answer option"
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 21387,
+        "fields": {
+            "question": 21354,
+            "description": "New answer option"
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 21388,
+        "fields": {
+            "question": 21351,
+            "description": "New answer option"
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 21389,
+        "fields": {
+            "question": 21355,
+            "description": "New answer option"
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 21390,
+        "fields": {
+            "question": 21348,
+            "description": "New answer option"
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 21397,
+        "fields": {
+            "question": 21350,
+            "description": "Heather Dunbar might have experience when it comes to internal affairs but when it comes to real world issues she knows nothing. I've been here through decades of foreign threats. I'm the only one of us that will be able to lead America forward into a new age of foreign politics."
         }
     }
 ];
@@ -5758,16 +5807,6 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 3317,
-        "fields": {
-            "answer": 5222,
-            "candidate": 1201,
-            "affected_candidate": 1200,
-            "global_multiplier": -0.005
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
         "pk": 3319,
         "fields": {
             "answer": 5224,
@@ -6198,26 +6237,6 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 21310,
-        "fields": {
-            "answer": 5220,
-            "candidate": 1201,
-            "affected_candidate": 1201,
-            "global_multiplier": 0.01
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 21311,
-        "fields": {
-            "answer": 5221,
-            "candidate": 1201,
-            "affected_candidate": 1201,
-            "global_multiplier": 0.005
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
         "pk": 21324,
         "fields": {
             "answer": 21322,
@@ -6241,6 +6260,76 @@ campaignTrail_temp.answer_score_global_json = [
         "pk": 21346,
         "fields": {
             "answer": 21344,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "global_multiplier": 0.1
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 21360,
+        "fields": {
+            "answer": 21356,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "global_multiplier": -0.005
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 21365,
+        "fields": {
+            "answer": 21358,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "global_multiplier": -0.005
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 21366,
+        "fields": {
+            "answer": 21363,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "global_multiplier": 0.005
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 21393,
+        "fields": {
+            "answer": 5184,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "global_multiplier": -0.01
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 21395,
+        "fields": {
+            "answer": 5185,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "global_multiplier": -0.005
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 21399,
+        "fields": {
+            "answer": 21397,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "global_multiplier": 0.005
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 21407,
+        "fields": {
+            "answer": 5259,
             "candidate": 1201,
             "affected_candidate": 1201,
             "global_multiplier": 0.1
@@ -9379,7 +9468,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 1036,
             "candidate": 1201,
             "affected_candidate": 1201,
-            "state_multiplier": 0.015
+            "state_multiplier": 0.02
         }
     },
     {
@@ -9390,7 +9479,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 1046,
             "candidate": 1201,
             "affected_candidate": 1201,
-            "state_multiplier": 0.015
+            "state_multiplier": 0.02
         }
     },
     {
@@ -10338,6 +10427,105 @@ campaignTrail_temp.answer_score_state_json = [
             "affected_candidate": 1201,
             "state_multiplier": -0.005
         }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21368,
+        "fields": {
+            "answer": 21036,
+            "state": 1011,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21369,
+        "fields": {
+            "answer": 21036,
+            "state": 1015,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21370,
+        "fields": {
+            "answer": 21036,
+            "state": 1025,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21371,
+        "fields": {
+            "answer": 21036,
+            "state": 1026,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21372,
+        "fields": {
+            "answer": 21036,
+            "state": 1033,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21373,
+        "fields": {
+            "answer": 21036,
+            "state": 1035,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21374,
+        "fields": {
+            "answer": 21036,
+            "state": 1040,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21375,
+        "fields": {
+            "answer": 21036,
+            "state": 1043,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 21376,
+        "fields": {
+            "answer": 21036,
+            "state": 1050,
+            "candidate": 1201,
+            "affected_candidate": 1201,
+            "state_multiplier": 0.03
+        }
     }
 ];
 
@@ -10510,7 +10698,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5184,
             "candidate": 1201,
-            "answer_feedback": "Petrov agrees to talk but he is not willing to let American forces into the Valley given his strategic interests in the caucus. He says Russia's strategic interests in the region are more important than American demands. Not surprised but hopefully we'll see his resolve faltering soon."
+            "answer_feedback": "Claire assures me. I order the mission and they barely make it to the ground before they are shot at. Withing mere minutes the mission failed and we were forced to withdraw. Russia is angered but Israel is "
         }
     },
     {
@@ -10767,24 +10955,6 @@ campaignTrail_temp.answer_feedback_json = [
     },
     {
         "model": "campaign_trail.answer_feedback",
-        "pk": 2711,
-        "fields": {
-            "answer": 5220,
-            "candidate": 1201,
-            "answer_feedback": "Petrov was respectful enough. I am surprised to say so, I thought he was only pulling the rug over my eyes but he tells me that we can work together, we even do a joint press conference. Pragmatic as hell if you ask me."
-        }
-    },
-    {
-        "model": "campaign_trail.answer_feedback",
-        "pk": 2712,
-        "fields": {
-            "answer": 5221,
-            "candidate": 1201,
-            "answer_feedback": "Petrov is clear, he doesn't want to be brought into a westernized world order but he knows that he can benefit from a victory. He believes that "
-        }
-    },
-    {
-        "model": "campaign_trail.answer_feedback",
         "pk": 2714,
         "fields": {
             "answer": 5224,
@@ -10798,7 +10968,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5233,
             "candidate": 1201,
-            "answer_feedback": "This is an obvious lie, and unfortunately I think it was too obvious, the crowd claps but it was obvious that they weren't convinced. "
+            "answer_feedback": "This is an obvious lie, and unfortunately I think it was too obvious, the crowd claps but it was obvious that they weren't convinced, luckily for me Claire walked in and took me away, 8 Russians were killed in the Jordan Valley."
         }
     },
     {
@@ -10983,15 +11153,6 @@ campaignTrail_temp.answer_feedback_json = [
     },
     {
         "model": "campaign_trail.answer_feedback",
-        "pk": 21312,
-        "fields": {
-            "answer": 5222,
-            "candidate": 1201,
-            "answer_feedback": "Petrov says that his army has held influence in the region for years and he won't give it up for a president who won't even win reelection in 2 years. If only he knew how far I'd go "
-        }
-    },
-    {
-        "model": "campaign_trail.answer_feedback",
         "pk": 21323,
         "fields": {
             "answer": 21322,
@@ -11014,7 +11175,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5231,
             "candidate": 1201,
-            "answer_feedback": "The crowd is electrified. We visit Iowa and give speeches all over the state. With our schedule clean we also meet with Harlan Traub, the chairman of the Iowa Democrats, a big name in the state, Dunbar barely missed out which helps us out tremendously."
+            "answer_feedback": "The crowd is electrified, they cheer and clap at every word like starving children cheer at getting food. In the middle of the speech however Claire walks in and hands me a note: \"Russians killed in Jordan Valley\"."
         }
     },
     {
@@ -11023,7 +11184,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5232,
             "candidate": 1201,
-            "answer_feedback": "The crowd cheers, they've been waiting for someone to tell them the truth. America is waiting for the same treatment and they will get it as soon as they vote for me."
+            "answer_feedback": "The crowd cheers, they've been waiting for someone to tell them the truth. America is waiting for the same treatment and they will get it as soon as they vote for me. Claire walks in and hands me a note: \"Russians killed in Jordan Valley\"."
         }
     },
     {
@@ -11033,6 +11194,42 @@ campaignTrail_temp.answer_feedback_json = [
             "answer": 21344,
             "candidate": 1201,
             "answer_feedback": "A few hours later it's announced that Conway has passed away. Brockhart takes the reigns of the Republican campaign. Sympathy pours into their campaign and their numbers surge. It's an awful situation to be in."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 21357,
+        "fields": {
+            "answer": 21356,
+            "candidate": 1201,
+            "answer_feedback": "This attack seems to hold. Our numbers don't seem to climb much but Dunbar's fall quite significantly. This might be the strategy we need to win, it's clear that people dislike me but if we make Dunbar even less popular we could actually win the primaries."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 21359,
+        "fields": {
+            "answer": 21358,
+            "candidate": 1201,
+            "answer_feedback": "Dunbar responds by saying many lawyers get into politics and that she's far more trustworthy than I am which isn't wrong but it doesn't breathe confidence with her campaign either."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 21364,
+        "fields": {
+            "answer": 21363,
+            "candidate": 1201,
+            "answer_feedback": "While flashing credentials usually might work, this time however it doesn't people hate me and me reminding them"
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 21398,
+        "fields": {
+            "answer": 21397,
+            "candidate": 1201,
+            "answer_feedback": "The crowd isn't as energized as other speeches might made them but they see the sincerity of the message.  My numbers actually seem to climb in Iowa."
         }
     }
 ];
@@ -11077,21 +11274,21 @@ const endingDefs = [
     {
         "id": 1794356107368,
         "variable": 0,
-        "operator": ">=",
-        "amount": 532,
+        "operator": "==",
+        "amount": 538,
         "endingTitle": "One Nation Underwood",
         "endingSubtitle": "",
-        "endingText": "",
-        "endingImage": "https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/538%20Ending",
+        "endingText": "There it was. Claire sitting at my side as the results poured in. There was no doubt about it, America was ours. All it took was a few well calculated hits on the nerves and the whole system crumbled. All that was left was the crumbs of a nation lost in it's own failures. We sat watching as the results poured in. Indiana, Kentucky, Blue. I couldn't help but grin, this was all that we needed to do? Claire looked at me, we both knew what this meant.</p>\n<p>One Nation, she said.</p>\n<p>I promised it to you</p>\n<p>No one could dare to disturb us, a few more hours passed and more and more came in. The Deep South? Blue. Texas? Blue. The Plains? Blue. It was a beauty unlike any other. I knew Claire thought the same. The last few reliable Republican states left were Idaho, Utah and Wyoming. I wasn't worried. Even if we lost them we had made our point. America could never rid itself of us no matter how hard it tried. Some might call this a parasite, I call it a savior. A guardian angel they are free to hate but not free to flee from. All that was left was to wait for those last few holdouts to be called.</p>\n<p>Claire went to the kitchen and got us some wine, the red from it a contrast with the blue map. We didn't bother looking at the count. We didn't care. The next few hours passed as if they were mere seconds, the first counts came in from Wyoming. Blue. \n<p>The whole nation went quiet and you stood here all this time, right at my side. Looking over my shoulder. I can't believe you are this naive.  Did you seriously think that I would let you live after you've seen all of this? No, of course not. Claire knew too, it seemed that you were the only one not to know. Zoe Barnes got killed for less but you know that don't you? You were there too. You were here for all of it and yet you think we are friends? All it will take is a small...stumble from your part and you'll fall right down onto the street below.</p>\n<p>It was nice having you here, you were quite entertaining. But you've outlived your purpose.",
+        "endingImage": "https://i.pinimg.com/736x/51/65/53/5165533e28852db06b04c64a06e7cf58.jpg",
         "endingHideImage": false,
-        "endingSlidesJson": "[\n  {\n    \"variable\": 0,\n    \"operator\": \">=\",\n    \"amount\": 532,\n    \"outcomeCondition\": \"ignore\",\n    \"title\": \"One Nation Underwood\",\n    \"subtitle\": \"\",\n    \"content\": \"\",\n    \"image\": \"https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/538%20Ending\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"ignore\",\n    \"answerConditionAnswer\": \"\",\n    \"answerConditionAnswers\": \"\",\n    \"audio\": {\n      \"title\": \"Don't Break A Promise\",\n      \"artist\": \"Jeff Beal\",\n      \"cover\": \"https://i.ytimg.com/vi/DlIgJVGfDQU/hqdefault.jpg?sqp=-oaymwEnCPYBEIoBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLD1CHR7QE3q6kv1_DTixlK4NEwaHg\",\n      \"url\": \"https://audio.jukehost.co.uk/01a23e7f-ac62-733c-88fb-2d06028eafae\"\n    }\n  },\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 349,\n    \"outcomeCondition\": \"ignore\",\n    \"title\": \"Real Estate\",\n    \"subtitle\": \"\",\n    \"content\": \"And there it was. My magnum opus. America reduced to it's knees at the sight of me, that's me and Claire always wanted. And yet it feels awfully calm. The streets are empty for the first time since I took power. Our dream achieved so easily, it feels like the jump from Representative to Vice President was harder than turning this ship around. A Titanic now unsunk. I walk to the window and look down at the street, people there small as rats, they've never been more than a means to an end and yet despite knowing they still fall for it. Every single time.</p>\\n<p>The inauguration goes as expected, my power consolidated, two chambers more than loyal to me, and here you are. Waiting like a dog to get my attention, it's pathetic. You truly thought that you had power over me? That your decisions truly mattered? No no, i always did what i wanted, i only made you think you mattered because it entertained me. Did you not learn anything from Zoe Barnes? A loyal sheep is only as important as it's shepherd makes it. And you, my friend, are worth nothing. You have done nothing of worth, have brought nothing of note. Your \",\n    \"image\": \"https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Screenshot%202026-11-10%20192557.png\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"not_has\",\n    \"answerConditionAnswer\": \"20806\",\n    \"answerConditionAnswers\": \"20806\",\n    \"audio\": {\n      \"title\": \"More Human Now\",\n      \"artist\": \"Jeff Beal\",\n      \"cover\": \"https://i.ytimg.com/vi/DlIgJVGfDQU/hqdefault.jpg?sqp=-oaymwEnCPYBEIoBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLD1CHR7QE3q6kv1_DTixlK4NEwaHg\",\n      \"url\": \"https://audio.jukehost.co.uk/01a1c802-d4e0-7034-9a7b-40a0caca0f6e\"\n    }\n  },\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 269,\n    \"outcomeCondition\": \"ignore\",\n    \"title\": \"Dunbar's Gamble Succeeds \",\n    \"subtitle\": \"\",\n    \"content\": \"<p>Despite Democrats being underwater in polls for almost 4 years, at times as bad as 18% under the Republicans but ever since she managed to take the nomination away from incumbent President Underwood the democrats have gotten a meteoric comeback in the polls climbing back and have taken the presidency yet again. The Republicans are now left to pick up the piece of an absolute disaster of a campaign, with their scandals and failures they are going to need to find a new direction to take so that they can hope to contest the 2020 election.</p>\\n<p>Heather Dunbar will take the oath of office as the first female President and a very progressive one at that. Her open criticism of corporations and practically calling America Works a Reaganesque program. Dunbar has made a lot of people happy and a lot of donors angry, her calls for minimum wage increases and pro-worker programs have made some believe that her victory will lead directly to a rise of a new progressive wing of the Democratic Party. The few progressive senators and congressmen that have been elected have already announced support for her and her victory. All that's left to see is whether she'll be able to pass anything of note.</p>\",\n    \"image\": \"https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Dunbar%20Ending\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"has\",\n    \"answerConditionAnswer\": \"20806\",\n    \"answerConditionAnswers\": \"20806\"\n  },\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 0,\n    \"outcomeCondition\": \"tie\",\n    \"title\": \"Flipism \",\n    \"subtitle\": \"\",\n    \"content\": \"<p>The people are angry. Nine weeks ago, we had an election in this country, but because two states refused to certify, neither Conway nor myself received the 270 electoral votes required for victory. So they gather here every morning to exercise their magnificent right, guaranteed by the First Amendment, to let their angry voices be heard.</p><p>And so, Thanksgiving, Christmas, and half of January have come and gone, and all three branches of government are in crisis. The Congress is in disarray, the Supreme Court is doubting justice and doomed to deadlock, and the executive branch is without a boss.</p><p> You see, my feeling is, I think the Founding Fathers, they just got tired. And really, can you blame them? I mean, you can't think of everything. Black swans, Murphy's Law. I mean, at a certain point, you just have to sign off and cross your goddamn fingers and hope for the best. Or adopt \\\"flipism,\\\" a pseudo-philosophy of life in which the most important decisions are made by the flipping of a coin. It was first introduced in the Disney comic book Flip Decision - one of my favorites - in which Donald Duck is persuaded by Professor Batty to make all the most important decisions based on the flipping of a coin.\\\"Life is but a gamble. Let flipism guide your ramble.\\\"</p><p>We've had this sort of trouble before. The election of 1800, Jefferson versus Burr. They wound up in a tie. 73 electoral votes each. That was the number required then, and that's when Congress tried to address what the Founding Fathers just couldn't imagine. And, poof, the Twelfth Amendment was born. And it says that if the states don't certify, it's the House that chooses the president and the Senate that chooses the vice president. Now the House is a bit of a mess, but the Senate is rather democratic in how they choose the VP. One person, one vote. But if there's a tie - and this is where Donald Duck comes in - it's resolved by the toss of a coin. A solution that's elegant as hell. But then there's no elegance in modern politics. It's mostly hell.</p><p>The identity of the next President of these United States is once again in the hands of a bunch of self-serving, money-hungry, boot-licking, power-seeking politicians who can be seduced or sucker punched or blackmailed into submission. And all I need is just one more vote than the other guy.</p><p>As you can see, the Founding Fathers didn't plan for this.</p><p>But I did.</p>\",\n    \"image\": \"https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Deadlock%20Ending\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"not_has\",\n    \"answerConditionAnswer\": \"\",\n    \"answerConditionAnswers\": \"\"\n  },\n  {\n    \"variable\": 0,\n    \"operator\": \"<\",\n    \"amount\": 269,\n    \"outcomeCondition\": \"loss\",\n    \"title\": \"Gutted\",\n    \"subtitle\": \"\",\n    \"content\": \"<p>In a shocking turnaround former Conway campaign manager Mark Usher has managed to turn the sinking Republican ship into a victory against the Democrats. Mark Usher was considered as a completely random pick as a compromise ever since the RNC deadlocked due to a huge amount of enthusiasm for the three main Republicans which eventually lead to the deadlock. But that's the story we all know. Who even is Mark Usher? His campaign has shown him to be a moderate Republican, akin to Conway in most aspects however differs from Conway on social issues, not being as conservative as he was.</p>\\n<p>That isn't much to go off of but it gives us a tiny glimpse at what his presidency might look like. For now Usher still remains relatively unknown to most Americans which will almost certainly cause him problems when it comes time for reelection or even the midterms. All we can hope for is that Usher will be a stable President that won't be embroiled in scandal like Walker and Underwood were.</p> \",\n    \"image\": \"https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Usher%20Ending\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"has\",\n    \"answerConditionAnswer\": \"20881\",\n    \"answerConditionAnswers\": \"20881\",\n    \"audio\": {\n      \"title\": \"To be King\",\n      \"artist\": \"Jeff Beal\",\n      \"cover\": \"\",\n      \"url\": \"https://audio.jukehost.co.uk/01a1d81e-7650-709b-a998-a78bb985a50a\"\n    }\n  },\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 0,\n    \"outcomeCondition\": \"ignore\",\n    \"title\": \"Conway wins the Election\",\n    \"subtitle\": \"\",\n    \"content\": \"\",\n    \"image\": \"https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Conway\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"ignore\",\n    \"answerConditionAnswer\": \"\",\n    \"answerConditionAnswers\": \"\"\n  }\n]",
-        "audioTitle": "Don't Break A Promise",
+        "endingSlidesJson": "[\n  {\n    \"variable\": 0,\n    \"operator\": \"==\",\n    \"amount\": 538,\n    \"outcomeCondition\": \"ignore\",\n    \"title\": \"One Nation Underwood\",\n    \"subtitle\": \"\",\n    \"content\": \"There it was. Claire sitting at my side as the results poured in. There was no doubt about it, America was ours. All it took was a few well calculated hits on the nerves and the whole system crumbled. All that was left was the crumbs of a nation lost in it's own failures. We sat watching as the results poured in. Indiana, Kentucky, Blue. I couldn't help but grin, this was all that we needed to do? Claire looked at me, we both knew what this meant.</p>\\n<p>One Nation, she said.</p>\\n<p>I promised it to you</p>\\n<p>No one could dare to disturb us, a few more hours passed and more and more came in. The Deep South? Blue. Texas? Blue. The Plains? Blue. It was a beauty unlike any other. I knew Claire thought the same. The last few reliable Republican states left were Idaho, Utah and Wyoming. I wasn't worried. Even if we lost them we had made our point. America could never rid itself of us no matter how hard it tried. Some might call this a parasite, I call it a savior. A guardian angel they are free to hate but not free to flee from. All that was left was to wait for those last few holdouts to be called.</p>\\n<p>Claire went to the kitchen and got us some wine, the red from it a contrast with the blue map. We didn't bother looking at the count. We didn't care. The next few hours passed as if they were mere seconds, the first counts came in from Wyoming. Blue. \\n<p>The whole nation went quiet and you stood here all this time, right at my side. Looking over my shoulder. I can't believe you are this naive.  Did you seriously think that I would let you live after you've seen all of this? No, of course not. Claire knew too, it seemed that you were the only one not to know. Zoe Barnes got killed for less but you know that don't you? You were there too. You were here for all of it and yet you think we are friends? All it will take is a small...stumble from your part and you'll fall right down onto the street below.</p>\\n<p>It was nice having you here, you were quite entertaining. But you've outlived your purpose.\",\n    \"image\": \"https://i.pinimg.com/736x/51/65/53/5165533e28852db06b04c64a06e7cf58.jpg\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"ignore\",\n    \"answerConditionAnswer\": \"\",\n    \"answerConditionAnswers\": \"\",\n    \"audio\": {\n      \"title\": \"Stamper's Grief\",\n      \"artist\": \"Jeff Beal\",\n      \"cover\": \"https://i.ytimg.com/vi/DlIgJVGfDQU/hqdefault.jpg?sqp=-oaymwEnCPYBEIoBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLD1CHR7QE3q6kv1_DTixlK4NEwaHg\",\n      \"url\": \"https://audio.jukehost.co.uk/01a26753-afdd-7216-af95-728282480831\"\n    }\n  },\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 349,\n    \"outcomeCondition\": \"ignore\",\n    \"title\": \"Real Estate\",\n    \"subtitle\": \"\",\n    \"content\": \"And there it was. My magnum opus. America reduced to it's knees at the sight of me, that's me and Claire always wanted. And yet it feels awfully calm. The streets are empty for the first time since I took power. Our dream achieved so easily, it feels like the jump from Representative to Vice President was harder than turning this ship around. A Titanic now unsunk. I walk to the window and look down at the street, people there small as rats, they've never been more than a means to an end and yet despite knowing they still fall for it. Every single time.</p>\\n<p>The inauguration goes as expected, my power consolidated, two chambers more than loyal to me, and here you are. Waiting like a dog to get my attention, it's pathetic. You truly thought that you had power over me? That your decisions truly mattered? No no, i always did what i wanted, i only made you think you mattered because it entertained me. Did you not learn anything from Zoe Barnes? A loyal sheep is only as important as it's shepherd makes it. And you, my friend, are worth nothing. You have done nothing of worth, have brought nothing of note. Your \",\n    \"image\": \"https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Screenshot%202026-11-10%20192557.png\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"not_has\",\n    \"answerConditionAnswer\": \"20806\",\n    \"answerConditionAnswers\": \"20806\",\n    \"audio\": {\n      \"title\": \"More Human Now\",\n      \"artist\": \"Jeff Beal\",\n      \"cover\": \"https://i.ytimg.com/vi/DlIgJVGfDQU/hqdefault.jpg?sqp=-oaymwEnCPYBEIoBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLD1CHR7QE3q6kv1_DTixlK4NEwaHg\",\n      \"url\": \"https://audio.jukehost.co.uk/01a1c802-d4e0-7034-9a7b-40a0caca0f6e\"\n    }\n  },\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 269,\n    \"outcomeCondition\": \"ignore\",\n    \"title\": \"Dunbar's Gamble Succeeds \",\n    \"subtitle\": \"\",\n    \"content\": \"<p>Despite Democrats being underwater in polls for almost 4 years, at times as bad as 18% under the Republicans but ever since she managed to take the nomination away from incumbent President Underwood the democrats have gotten a meteoric comeback in the polls climbing back and have taken the presidency yet again. The Republicans are now left to pick up the piece of an absolute disaster of a campaign, with their scandals and failures they are going to need to find a new direction to take so that they can hope to contest the 2020 election.</p>\\n<p>Heather Dunbar will take the oath of office as the first female President and a very progressive one at that. Her open criticism of corporations and practically calling America Works a Reaganesque program. Dunbar has made a lot of people happy and a lot of donors angry, her calls for minimum wage increases and pro-worker programs have made some believe that her victory will lead directly to a rise of a new progressive wing of the Democratic Party. The few progressive senators and congressmen that have been elected have already announced support for her and her victory. All that's left to see is whether she'll be able to pass anything of note.</p>\",\n    \"image\": \"https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Dunbar%20Ending\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"has\",\n    \"answerConditionAnswer\": \"20806\",\n    \"answerConditionAnswers\": \"20806\"\n  },\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 0,\n    \"outcomeCondition\": \"tie\",\n    \"title\": \"Flipism \",\n    \"subtitle\": \"\",\n    \"content\": \"<p>The people are angry. Nine weeks ago, we had an election in this country, but because two states refused to certify, neither Conway nor myself received the 270 electoral votes required for victory. So they gather here every morning to exercise their magnificent right, guaranteed by the First Amendment, to let their angry voices be heard.</p><p>And so, Thanksgiving, Christmas, and half of January have come and gone, and all three branches of government are in crisis. The Congress is in disarray, the Supreme Court is doubting justice and doomed to deadlock, and the executive branch is without a boss.</p><p> You see, my feeling is, I think the Founding Fathers, they just got tired. And really, can you blame them? I mean, you can't think of everything. Black swans, Murphy's Law. I mean, at a certain point, you just have to sign off and cross your goddamn fingers and hope for the best. Or adopt \\\"flipism,\\\" a pseudo-philosophy of life in which the most important decisions are made by the flipping of a coin. It was first introduced in the Disney comic book Flip Decision - one of my favorites - in which Donald Duck is persuaded by Professor Batty to make all the most important decisions based on the flipping of a coin.\\\"Life is but a gamble. Let flipism guide your ramble.\\\"</p><p>We've had this sort of trouble before. The election of 1800, Jefferson versus Burr. They wound up in a tie. 73 electoral votes each. That was the number required then, and that's when Congress tried to address what the Founding Fathers just couldn't imagine. And, poof, the Twelfth Amendment was born. And it says that if the states don't certify, it's the House that chooses the president and the Senate that chooses the vice president. Now the House is a bit of a mess, but the Senate is rather democratic in how they choose the VP. One person, one vote. But if there's a tie - and this is where Donald Duck comes in - it's resolved by the toss of a coin. A solution that's elegant as hell. But then there's no elegance in modern politics. It's mostly hell.</p><p>The identity of the next President of these United States is once again in the hands of a bunch of self-serving, money-hungry, boot-licking, power-seeking politicians who can be seduced or sucker punched or blackmailed into submission. And all I need is just one more vote than the other guy.</p><p>As you can see, the Founding Fathers didn't plan for this.</p><p>But I did.</p>\",\n    \"image\": \"https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Deadlock%20Ending\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"not_has\",\n    \"answerConditionAnswer\": \"\",\n    \"answerConditionAnswers\": \"\"\n  },\n  {\n    \"variable\": 0,\n    \"operator\": \"<\",\n    \"amount\": 269,\n    \"outcomeCondition\": \"loss\",\n    \"title\": \"Gutted\",\n    \"subtitle\": \"\",\n    \"content\": \"<p>In a shocking turnaround former Conway campaign manager Mark Usher has managed to turn the sinking Republican ship into a victory against the Democrats. Mark Usher was considered as a completely random pick as a compromise ever since the RNC deadlocked due to a huge amount of enthusiasm for the three main Republicans which eventually lead to the deadlock. But that's the story we all know. Who even is Mark Usher? His campaign has shown him to be a moderate Republican, akin to Conway in most aspects however differs from Conway on social issues, not being as conservative as he was.</p>\\n<p>That isn't much to go off of but it gives us a tiny glimpse at what his presidency might look like. For now Usher still remains relatively unknown to most Americans which will almost certainly cause him problems when it comes time for reelection or even the midterms. All we can hope for is that Usher will be a stable President that won't be embroiled in scandal like Walker and Underwood were.</p> \",\n    \"image\": \"https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Usher%20Ending\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"has\",\n    \"answerConditionAnswer\": \"20881\",\n    \"answerConditionAnswers\": \"20881\",\n    \"audio\": {\n      \"title\": \"To be King\",\n      \"artist\": \"Jeff Beal\",\n      \"cover\": \"\",\n      \"url\": \"https://audio.jukehost.co.uk/01a1d81e-7650-709b-a998-a78bb985a50a\"\n    }\n  },\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 0,\n    \"outcomeCondition\": \"ignore\",\n    \"title\": \"Conway wins the Election\",\n    \"subtitle\": \"\",\n    \"content\": \"\",\n    \"image\": \"https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Conway\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"ignore\",\n    \"answerConditionAnswer\": \"\",\n    \"answerConditionAnswers\": \"\"\n  }\n]",
+        "audioTitle": "Stamper's Grief",
         "audioArtist": "Jeff Beal",
         "audioCover": "https://i.ytimg.com/vi/DlIgJVGfDQU/hqdefault.jpg?sqp=-oaymwEnCPYBEIoBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLD1CHR7QE3q6kv1_DTixlK4NEwaHg",
-        "audioUrl": "https://audio.jukehost.co.uk/01a23e7f-ac62-733c-88fb-2d06028eafae",
-        "endingAccentColor": "#11299e",
-        "endingBackgroundColor": "#ffffff",
-        "endingTextColor": "#000000",
+        "audioUrl": "https://audio.jukehost.co.uk/01a26753-afdd-7216-af95-728282480831",
+        "endingAccentColor": "transparent",
+        "endingBackgroundColor": "#000000",
+        "endingTextColor": "#ffffff",
         "variableConditions": [],
         "variableConditionOperator": "AND",
         "outcomeCondition": "ignore",
@@ -11752,43 +11949,38 @@ cyoAdventure = function (a) {
     if (ans == 5176 && icoattack == 2) {
         questionSwapper(1060, 21321);
     }
-    if ((ans == 5227 || ans == 5228 || ans == 5229 || ans == 5230) && ico < 0 && china < 0 && russia < 0 && conwayassassination > 0) {
+    if ((ans == 5227 || ans == 5228 || ans == 5229 || ans == 5230) && ico < 0 && china < 0 && russia < 0) {
         questionSwapper(1073, 21343);
     }
 
     // [JETS_CYOA_VARIABLE_EFFECTS_START]
-    // -1 haas
-    if ([5147, 20887].includes(ans)) {
-        haas -= 1;
+    // +2 conway
+    if ([5147, 5262, 5212].includes(ans)) {
+        conway += 2;
     }
 
-    // +1 conwayassassination
-    if ([5147, 20868, 5215, 5212].includes(ans)) {
-        conwayassassination += 1;
-    }
-
-    // -3 conwayassassination
-    if ([5148, 5149, 20887, 20902, 20854].includes(ans)) {
-        conwayassassination -= 3;
+    // -3 conway
+    if ([5148, 5149, 20887, 20902].includes(ans)) {
+        conway -= 3;
     }
 
     // +2 haas
-    if ([5148, 20867, 20914, 5171].includes(ans)) {
+    if ([5148, 20867, 5171].includes(ans)) {
         haas += 2;
     }
 
     // +1 mendoza
-    if ([5148, 20846, 20867, 20914, 20868, 5172].includes(ans)) {
+    if ([5148, 20867, 5172].includes(ans)) {
         mendoza += 1;
     }
 
     // +2 mendoza
-    if (ans == 5149) {
+    if ([5149, 20846].includes(ans)) {
         mendoza += 2;
     }
 
     // +1 haas
-    if ([5149, 20868].includes(ans)) {
+    if (ans == 5149) {
         haas += 1;
     }
 
@@ -11797,14 +11989,14 @@ cyoAdventure = function (a) {
         primaries -= 3;
     }
 
-    // +5 haas
+    // +3 haas
     if (ans == 20846) {
-        haas += 5;
+        haas += 3;
     }
 
-    // -1 conwayassassination
-    if (ans == 20846) {
-        conwayassassination -= 1;
+    // -1 conway
+    if ([20846, 20868, 5215].includes(ans)) {
+        conway -= 1;
     }
 
     // +3 primaries
@@ -11823,7 +12015,7 @@ cyoAdventure = function (a) {
     }
 
     // +2 primaries
-    if ([5147, 5156, 5263, 5173, 5231].includes(ans)) {
+    if ([5147, 5156, 5263, 5173, 5231, 21356, 21397, 21385, 21386, 21387, 21388, 21390, 21389].includes(ans)) {
         primaries += 2;
     }
 
@@ -11832,13 +12024,18 @@ cyoAdventure = function (a) {
         mendoza += 5;
     }
 
+    // -1 haas
+    if ([20887, 20868].includes(ans)) {
+        haas -= 1;
+    }
+
     // -1 mendoza
-    if (ans == 20902) {
+    if ([20902, 20868].includes(ans)) {
         mendoza -= 1;
     }
 
     // -3 haas
-    if (ans == 20902) {
+    if ([20902, 20854].includes(ans)) {
         haas -= 3;
     }
 
@@ -11862,24 +12059,34 @@ cyoAdventure = function (a) {
         primaries += 1;
     }
 
-    // +3 conwayassassination
+    // +3 conway
     if ([20867, 5170].includes(ans)) {
-        conwayassassination += 3;
+        conway += 3;
     }
 
-    // -2 conwayassassination
-    if ([20914, 5263].includes(ans)) {
-        conwayassassination -= 2;
+    // +5 haas
+    if (ans == 20914) {
+        haas += 5;
     }
 
-    // -2 haas
+    // +3 mendoza
+    if (ans == 20914) {
+        mendoza += 3;
+    }
+
+    // -5 conway
+    if (ans == 20914) {
+        conway -= 5;
+    }
+
+    // -3 conwayassassination
     if (ans == 20854) {
-        haas -= 2;
+        conwayassassination -= 3;
     }
 
-    // +2 conwayassassination
-    if (ans == 5262) {
-        conwayassassination += 2;
+    // -2 conway
+    if ([5263, 20854].includes(ans)) {
+        conway -= 2;
     }
 
     // +1 midterms
@@ -11903,7 +12110,7 @@ cyoAdventure = function (a) {
     }
 
     // -1 russia
-    if (ans == 5176) {
+    if ([5176, 5184].includes(ans)) {
         russia -= 1;
     }
 
@@ -11928,8 +12135,28 @@ cyoAdventure = function (a) {
     }
 
     // +1 icoattack
-    if ([5149, 5174].includes(ans)) {
+    if ([5149, 5174, 21326].includes(ans)) {
         icoattack += 1;
+    }
+
+    // -1 primaries
+    if ([21358, 21363].includes(ans)) {
+        primaries -= 1;
+    }
+
+    // +1 conwayassassination
+    if ([5145, 5212, 5215, 5175, 5201, 5176].includes(ans)) {
+        conwayassassination += 1;
+    }
+
+    // +1 corruption
+    if ([5212, 20859].includes(ans)) {
+        corruption += 1;
+    }
+
+    // +1 ico
+    if (ans == 5200) {
+        ico += 1;
     }
     // [JETS_CYOA_VARIABLE_EFFECTS_END]
     swapRules.forEach(rule => {
@@ -11994,6 +12221,10 @@ switcheroo4();
 }
 if (ans == 21344) {
 switcheroo5();
+}
+if (ans == 5224 && republicanTie()) {
+    switcheroo4();                 // Usher as the compromise pick
+    questionSwapper(1067, 20880);  // swap in the Usher announcement question
 }
 }
 function switcheroo1() {
@@ -12684,6 +12915,12 @@ background: radial-gradient(circle at top, #dbeafe, #f0f9ff, #ffffff);
         };
     }
     })(jQuery, "tooltipPlugin", {}, null, ["getValue"]);
+
+function republicanTie() {
+    var top = Math.max(conway, haas, mendoza);
+    var leaders = [conway, haas, mendoza].filter(function (v) { return v === top; }).length;
+    return top >= 8 && leaders > 1;
+}
 //#endcode
 
 campaignTrail_temp.jet_data = [{
@@ -12776,24 +13013,17 @@ campaignTrail_temp.jet_data = [{
         }
     },
     "cyoa_variable_effects": {
-        "20805": {
-            "id": 20805,
-            "answer": 5147,
-            "variable": "haas",
-            "operation": "subtract",
-            "amount": 1
-        },
         "20806": {
             "id": 20806,
             "answer": 5147,
-            "variable": "conwayassassination",
+            "variable": "conway",
             "operation": "add",
-            "amount": 1
+            "amount": 2
         },
         "20807": {
             "id": 20807,
             "answer": 5148,
-            "variable": "conwayassassination",
+            "variable": "conway",
             "operation": "subtract",
             "amount": 3
         },
@@ -12828,7 +13058,7 @@ campaignTrail_temp.jet_data = [{
         "20812": {
             "id": 20812,
             "answer": 5149,
-            "variable": "conwayassassination",
+            "variable": "conway",
             "operation": "subtract",
             "amount": 3
         },
@@ -12844,19 +13074,19 @@ campaignTrail_temp.jet_data = [{
             "answer": 20846,
             "variable": "mendoza",
             "operation": "add",
-            "amount": 1
+            "amount": 2
         },
         "20852": {
             "id": 20852,
             "answer": 20846,
             "variable": "haas",
             "operation": "add",
-            "amount": 5
+            "amount": 3
         },
         "20855": {
             "id": 20855,
             "answer": 20846,
-            "variable": "conwayassassination",
+            "variable": "conway",
             "operation": "subtract",
             "amount": 1
         },
@@ -12926,7 +13156,7 @@ campaignTrail_temp.jet_data = [{
         "20908": {
             "id": 20908,
             "answer": 20887,
-            "variable": "conwayassassination",
+            "variable": "conway",
             "operation": "subtract",
             "amount": 3
         },
@@ -12954,7 +13184,7 @@ campaignTrail_temp.jet_data = [{
         "20933": {
             "id": 20933,
             "answer": 20902,
-            "variable": "conwayassassination",
+            "variable": "conway",
             "operation": "subtract",
             "amount": 3
         },
@@ -13031,7 +13261,7 @@ campaignTrail_temp.jet_data = [{
         "21006": {
             "id": 21006,
             "answer": 20867,
-            "variable": "conwayassassination",
+            "variable": "conway",
             "operation": "add",
             "amount": 3
         },
@@ -13047,28 +13277,28 @@ campaignTrail_temp.jet_data = [{
             "answer": 20914,
             "variable": "haas",
             "operation": "add",
-            "amount": 2
+            "amount": 5
         },
         "21009": {
             "id": 21009,
             "answer": 20914,
             "variable": "mendoza",
             "operation": "add",
-            "amount": 1
+            "amount": 3
         },
         "21010": {
             "id": 21010,
             "answer": 20914,
-            "variable": "conwayassassination",
+            "variable": "conway",
             "operation": "subtract",
-            "amount": 2
+            "amount": 5
         },
         "21011": {
             "id": 21011,
             "answer": 20854,
             "variable": "haas",
             "operation": "subtract",
-            "amount": 2
+            "amount": 3
         },
         "21012": {
             "id": 21012,
@@ -13123,27 +13353,27 @@ campaignTrail_temp.jet_data = [{
             "id": 21032,
             "answer": 20868,
             "variable": "mendoza",
-            "operation": "add",
+            "operation": "subtract",
             "amount": 1
         },
         "21033": {
             "id": 21033,
             "answer": 20868,
             "variable": "haas",
-            "operation": "add",
+            "operation": "subtract",
             "amount": 1
         },
         "21034": {
             "id": 21034,
             "answer": 20868,
-            "variable": "conwayassassination",
-            "operation": "add",
+            "variable": "conway",
+            "operation": "subtract",
             "amount": 1
         },
         "21080": {
             "id": 21080,
             "answer": 5170,
-            "variable": "conwayassassination",
+            "variable": "conway",
             "operation": "add",
             "amount": 3
         },
@@ -13171,7 +13401,7 @@ campaignTrail_temp.jet_data = [{
         "21086": {
             "id": 21086,
             "answer": 5262,
-            "variable": "conwayassassination",
+            "variable": "conway",
             "operation": "add",
             "amount": 2
         },
@@ -13185,7 +13415,7 @@ campaignTrail_temp.jet_data = [{
         "21089": {
             "id": 21089,
             "answer": 5263,
-            "variable": "conwayassassination",
+            "variable": "conway",
             "operation": "subtract",
             "amount": 2
         },
@@ -13388,16 +13618,170 @@ campaignTrail_temp.jet_data = [{
         "21347": {
             "id": 21347,
             "answer": 5215,
-            "variable": "conwayassassination",
-            "operation": "add",
+            "variable": "conway",
+            "operation": "subtract",
             "amount": 1
         },
         "21349": {
             "id": 21349,
             "answer": 5212,
+            "variable": "conway",
+            "operation": "add",
+            "amount": 2
+        },
+        "21361": {
+            "id": 21361,
+            "answer": 21356,
+            "variable": "primaries",
+            "operation": "add",
+            "amount": 2
+        },
+        "21362": {
+            "id": 21362,
+            "answer": 21358,
+            "variable": "primaries",
+            "operation": "subtract",
+            "amount": 1
+        },
+        "21367": {
+            "id": 21367,
+            "answer": 21363,
+            "variable": "primaries",
+            "operation": "subtract",
+            "amount": 1
+        },
+        "21377": {
+            "id": 21377,
+            "answer": 5145,
             "variable": "conwayassassination",
             "operation": "add",
             "amount": 1
+        },
+        "21378": {
+            "id": 21378,
+            "answer": 5212,
+            "variable": "corruption",
+            "operation": "add",
+            "amount": 1
+        },
+        "21379": {
+            "id": 21379,
+            "answer": 5212,
+            "variable": "conwayassassination",
+            "operation": "add",
+            "amount": 1
+        },
+        "21380": {
+            "id": 21380,
+            "answer": 5215,
+            "variable": "conwayassassination",
+            "operation": "add",
+            "amount": 1
+        },
+        "21381": {
+            "id": 21381,
+            "answer": 5175,
+            "variable": "conwayassassination",
+            "operation": "add",
+            "amount": 1
+        },
+        "21382": {
+            "id": 21382,
+            "answer": 20859,
+            "variable": "corruption",
+            "operation": "add",
+            "amount": 1
+        },
+        "21383": {
+            "id": 21383,
+            "answer": 5201,
+            "variable": "conwayassassination",
+            "operation": "add",
+            "amount": 1
+        },
+        "21384": {
+            "id": 21384,
+            "answer": 5176,
+            "variable": "conwayassassination",
+            "operation": "add",
+            "amount": 1
+        },
+        "21391": {
+            "id": 21391,
+            "answer": 21326,
+            "variable": "icoattack",
+            "operation": "add",
+            "amount": 1
+        },
+        "21392": {
+            "id": 21392,
+            "answer": 5200,
+            "variable": "ico",
+            "operation": "add",
+            "amount": 1
+        },
+        "21394": {
+            "id": 21394,
+            "answer": 5184,
+            "variable": "russia",
+            "operation": "subtract",
+            "amount": 1
+        },
+        "21400": {
+            "id": 21400,
+            "answer": 21397,
+            "variable": "primaries",
+            "operation": "add",
+            "amount": 2
+        },
+        "21401": {
+            "id": 21401,
+            "answer": 21385,
+            "variable": "primaries",
+            "operation": "add",
+            "amount": 2
+        },
+        "21402": {
+            "id": 21402,
+            "answer": 21386,
+            "variable": "primaries",
+            "operation": "add",
+            "amount": 2
+        },
+        "21403": {
+            "id": 21403,
+            "answer": 21387,
+            "variable": "primaries",
+            "operation": "add",
+            "amount": 2
+        },
+        "21404": {
+            "id": 21404,
+            "answer": 21388,
+            "variable": "primaries",
+            "operation": "add",
+            "amount": 2
+        },
+        "21405": {
+            "id": 21405,
+            "answer": 21390,
+            "variable": "primaries",
+            "operation": "add",
+            "amount": 2
+        },
+        "21406": {
+            "id": 21406,
+            "answer": 21389,
+            "variable": "primaries",
+            "operation": "add",
+            "amount": 2
+        },
+        "21408": {
+            "id": 21408,
+            "answer": 20854,
+            "variable": "conway",
+            "operation": "subtract",
+            "amount": 2
         }
     },
     "cyoa_campaign_data_stats": {
@@ -13636,11 +14020,6 @@ campaignTrail_temp.jet_data = [{
                     "variable": "russia",
                     "comparator": "<",
                     "value": 0
-                },
-                {
-                    "variable": "conwayassassination",
-                    "comparator": ">",
-                    "value": 0
                 }
             ],
             "swaps": [
@@ -13657,20 +14036,20 @@ campaignTrail_temp.jet_data = [{
         "1794356107368": {
             "id": 1794356107368,
             "variable": 0,
-            "operator": ">=",
-            "amount": 532,
+            "operator": "==",
+            "amount": 538,
             "endingTitle": "One Nation Underwood",
             "endingSubtitle": "",
-            "endingImage": "https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/538%20Ending",
-            "endingText": "",
-            "endingSlidesJson": "[\n  {\n    \"variable\": 0,\n    \"operator\": \">=\",\n    \"amount\": 532,\n    \"outcomeCondition\": \"ignore\",\n    \"title\": \"One Nation Underwood\",\n    \"subtitle\": \"\",\n    \"content\": \"\",\n    \"image\": \"https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/538%20Ending\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"ignore\",\n    \"answerConditionAnswer\": \"\",\n    \"answerConditionAnswers\": \"\",\n    \"audio\": {\n      \"title\": \"Don't Break A Promise\",\n      \"artist\": \"Jeff Beal\",\n      \"cover\": \"https://i.ytimg.com/vi/DlIgJVGfDQU/hqdefault.jpg?sqp=-oaymwEnCPYBEIoBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLD1CHR7QE3q6kv1_DTixlK4NEwaHg\",\n      \"url\": \"https://audio.jukehost.co.uk/01a23e7f-ac62-733c-88fb-2d06028eafae\"\n    }\n  },\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 349,\n    \"outcomeCondition\": \"ignore\",\n    \"title\": \"Real Estate\",\n    \"subtitle\": \"\",\n    \"content\": \"And there it was. My magnum opus. America reduced to it's knees at the sight of me, that's me and Claire always wanted. And yet it feels awfully calm. The streets are empty for the first time since I took power. Our dream achieved so easily, it feels like the jump from Representative to Vice President was harder than turning this ship around. A Titanic now unsunk. I walk to the window and look down at the street, people there small as rats, they've never been more than a means to an end and yet despite knowing they still fall for it. Every single time.</p>\\n<p>The inauguration goes as expected, my power consolidated, two chambers more than loyal to me, and here you are. Waiting like a dog to get my attention, it's pathetic. You truly thought that you had power over me? That your decisions truly mattered? No no, i always did what i wanted, i only made you think you mattered because it entertained me. Did you not learn anything from Zoe Barnes? A loyal sheep is only as important as it's shepherd makes it. And you, my friend, are worth nothing. You have done nothing of worth, have brought nothing of note. Your \",\n    \"image\": \"https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Screenshot%202026-11-10%20192557.png\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"not_has\",\n    \"answerConditionAnswer\": \"20806\",\n    \"answerConditionAnswers\": \"20806\",\n    \"audio\": {\n      \"title\": \"More Human Now\",\n      \"artist\": \"Jeff Beal\",\n      \"cover\": \"https://i.ytimg.com/vi/DlIgJVGfDQU/hqdefault.jpg?sqp=-oaymwEnCPYBEIoBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLD1CHR7QE3q6kv1_DTixlK4NEwaHg\",\n      \"url\": \"https://audio.jukehost.co.uk/01a1c802-d4e0-7034-9a7b-40a0caca0f6e\"\n    }\n  },\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 269,\n    \"outcomeCondition\": \"ignore\",\n    \"title\": \"Dunbar's Gamble Succeeds \",\n    \"subtitle\": \"\",\n    \"content\": \"<p>Despite Democrats being underwater in polls for almost 4 years, at times as bad as 18% under the Republicans but ever since she managed to take the nomination away from incumbent President Underwood the democrats have gotten a meteoric comeback in the polls climbing back and have taken the presidency yet again. The Republicans are now left to pick up the piece of an absolute disaster of a campaign, with their scandals and failures they are going to need to find a new direction to take so that they can hope to contest the 2020 election.</p>\\n<p>Heather Dunbar will take the oath of office as the first female President and a very progressive one at that. Her open criticism of corporations and practically calling America Works a Reaganesque program. Dunbar has made a lot of people happy and a lot of donors angry, her calls for minimum wage increases and pro-worker programs have made some believe that her victory will lead directly to a rise of a new progressive wing of the Democratic Party. The few progressive senators and congressmen that have been elected have already announced support for her and her victory. All that's left to see is whether she'll be able to pass anything of note.</p>\",\n    \"image\": \"https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Dunbar%20Ending\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"has\",\n    \"answerConditionAnswer\": \"20806\",\n    \"answerConditionAnswers\": \"20806\"\n  },\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 0,\n    \"outcomeCondition\": \"tie\",\n    \"title\": \"Flipism \",\n    \"subtitle\": \"\",\n    \"content\": \"<p>The people are angry. Nine weeks ago, we had an election in this country, but because two states refused to certify, neither Conway nor myself received the 270 electoral votes required for victory. So they gather here every morning to exercise their magnificent right, guaranteed by the First Amendment, to let their angry voices be heard.</p><p>And so, Thanksgiving, Christmas, and half of January have come and gone, and all three branches of government are in crisis. The Congress is in disarray, the Supreme Court is doubting justice and doomed to deadlock, and the executive branch is without a boss.</p><p> You see, my feeling is, I think the Founding Fathers, they just got tired. And really, can you blame them? I mean, you can't think of everything. Black swans, Murphy's Law. I mean, at a certain point, you just have to sign off and cross your goddamn fingers and hope for the best. Or adopt \\\"flipism,\\\" a pseudo-philosophy of life in which the most important decisions are made by the flipping of a coin. It was first introduced in the Disney comic book Flip Decision - one of my favorites - in which Donald Duck is persuaded by Professor Batty to make all the most important decisions based on the flipping of a coin.\\\"Life is but a gamble. Let flipism guide your ramble.\\\"</p><p>We've had this sort of trouble before. The election of 1800, Jefferson versus Burr. They wound up in a tie. 73 electoral votes each. That was the number required then, and that's when Congress tried to address what the Founding Fathers just couldn't imagine. And, poof, the Twelfth Amendment was born. And it says that if the states don't certify, it's the House that chooses the president and the Senate that chooses the vice president. Now the House is a bit of a mess, but the Senate is rather democratic in how they choose the VP. One person, one vote. But if there's a tie - and this is where Donald Duck comes in - it's resolved by the toss of a coin. A solution that's elegant as hell. But then there's no elegance in modern politics. It's mostly hell.</p><p>The identity of the next President of these United States is once again in the hands of a bunch of self-serving, money-hungry, boot-licking, power-seeking politicians who can be seduced or sucker punched or blackmailed into submission. And all I need is just one more vote than the other guy.</p><p>As you can see, the Founding Fathers didn't plan for this.</p><p>But I did.</p>\",\n    \"image\": \"https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Deadlock%20Ending\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"not_has\",\n    \"answerConditionAnswer\": \"\",\n    \"answerConditionAnswers\": \"\"\n  },\n  {\n    \"variable\": 0,\n    \"operator\": \"<\",\n    \"amount\": 269,\n    \"outcomeCondition\": \"loss\",\n    \"title\": \"Gutted\",\n    \"subtitle\": \"\",\n    \"content\": \"<p>In a shocking turnaround former Conway campaign manager Mark Usher has managed to turn the sinking Republican ship into a victory against the Democrats. Mark Usher was considered as a completely random pick as a compromise ever since the RNC deadlocked due to a huge amount of enthusiasm for the three main Republicans which eventually lead to the deadlock. But that's the story we all know. Who even is Mark Usher? His campaign has shown him to be a moderate Republican, akin to Conway in most aspects however differs from Conway on social issues, not being as conservative as he was.</p>\\n<p>That isn't much to go off of but it gives us a tiny glimpse at what his presidency might look like. For now Usher still remains relatively unknown to most Americans which will almost certainly cause him problems when it comes time for reelection or even the midterms. All we can hope for is that Usher will be a stable President that won't be embroiled in scandal like Walker and Underwood were.</p> \",\n    \"image\": \"https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Usher%20Ending\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"has\",\n    \"answerConditionAnswer\": \"20881\",\n    \"answerConditionAnswers\": \"20881\",\n    \"audio\": {\n      \"title\": \"To be King\",\n      \"artist\": \"Jeff Beal\",\n      \"cover\": \"\",\n      \"url\": \"https://audio.jukehost.co.uk/01a1d81e-7650-709b-a998-a78bb985a50a\"\n    }\n  },\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 0,\n    \"outcomeCondition\": \"ignore\",\n    \"title\": \"Conway wins the Election\",\n    \"subtitle\": \"\",\n    \"content\": \"\",\n    \"image\": \"https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Conway\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"ignore\",\n    \"answerConditionAnswer\": \"\",\n    \"answerConditionAnswers\": \"\"\n  }\n]",
-            "audioTitle": "Don't Break A Promise",
+            "endingImage": "https://i.pinimg.com/736x/51/65/53/5165533e28852db06b04c64a06e7cf58.jpg",
+            "endingText": "There it was. Claire sitting at my side as the results poured in. There was no doubt about it, America was ours. All it took was a few well calculated hits on the nerves and the whole system crumbled. All that was left was the crumbs of a nation lost in it's own failures. We sat watching as the results poured in. Indiana, Kentucky, Blue. I couldn't help but grin, this was all that we needed to do? Claire looked at me, we both knew what this meant.</p>\n<p>One Nation, she said.</p>\n<p>I promised it to you</p>\n<p>No one could dare to disturb us, a few more hours passed and more and more came in. The Deep South? Blue. Texas? Blue. The Plains? Blue. It was a beauty unlike any other. I knew Claire thought the same. The last few reliable Republican states left were Idaho, Utah and Wyoming. I wasn't worried. Even if we lost them we had made our point. America could never rid itself of us no matter how hard it tried. Some might call this a parasite, I call it a savior. A guardian angel they are free to hate but not free to flee from. All that was left was to wait for those last few holdouts to be called.</p>\n<p>Claire went to the kitchen and got us some wine, the red from it a contrast with the blue map. We didn't bother looking at the count. We didn't care. The next few hours passed as if they were mere seconds, the first counts came in from Wyoming. Blue. \n<p>The whole nation went quiet and you stood here all this time, right at my side. Looking over my shoulder. I can't believe you are this naive.  Did you seriously think that I would let you live after you've seen all of this? No, of course not. Claire knew too, it seemed that you were the only one not to know. Zoe Barnes got killed for less but you know that don't you? You were there too. You were here for all of it and yet you think we are friends? All it will take is a small...stumble from your part and you'll fall right down onto the street below.</p>\n<p>It was nice having you here, you were quite entertaining. But you've outlived your purpose.",
+            "endingSlidesJson": "[\n  {\n    \"variable\": 0,\n    \"operator\": \"==\",\n    \"amount\": 538,\n    \"outcomeCondition\": \"ignore\",\n    \"title\": \"One Nation Underwood\",\n    \"subtitle\": \"\",\n    \"content\": \"There it was. Claire sitting at my side as the results poured in. There was no doubt about it, America was ours. All it took was a few well calculated hits on the nerves and the whole system crumbled. All that was left was the crumbs of a nation lost in it's own failures. We sat watching as the results poured in. Indiana, Kentucky, Blue. I couldn't help but grin, this was all that we needed to do? Claire looked at me, we both knew what this meant.</p>\\n<p>One Nation, she said.</p>\\n<p>I promised it to you</p>\\n<p>No one could dare to disturb us, a few more hours passed and more and more came in. The Deep South? Blue. Texas? Blue. The Plains? Blue. It was a beauty unlike any other. I knew Claire thought the same. The last few reliable Republican states left were Idaho, Utah and Wyoming. I wasn't worried. Even if we lost them we had made our point. America could never rid itself of us no matter how hard it tried. Some might call this a parasite, I call it a savior. A guardian angel they are free to hate but not free to flee from. All that was left was to wait for those last few holdouts to be called.</p>\\n<p>Claire went to the kitchen and got us some wine, the red from it a contrast with the blue map. We didn't bother looking at the count. We didn't care. The next few hours passed as if they were mere seconds, the first counts came in from Wyoming. Blue. \\n<p>The whole nation went quiet and you stood here all this time, right at my side. Looking over my shoulder. I can't believe you are this naive.  Did you seriously think that I would let you live after you've seen all of this? No, of course not. Claire knew too, it seemed that you were the only one not to know. Zoe Barnes got killed for less but you know that don't you? You were there too. You were here for all of it and yet you think we are friends? All it will take is a small...stumble from your part and you'll fall right down onto the street below.</p>\\n<p>It was nice having you here, you were quite entertaining. But you've outlived your purpose.\",\n    \"image\": \"https://i.pinimg.com/736x/51/65/53/5165533e28852db06b04c64a06e7cf58.jpg\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"ignore\",\n    \"answerConditionAnswer\": \"\",\n    \"answerConditionAnswers\": \"\",\n    \"audio\": {\n      \"title\": \"Stamper's Grief\",\n      \"artist\": \"Jeff Beal\",\n      \"cover\": \"https://i.ytimg.com/vi/DlIgJVGfDQU/hqdefault.jpg?sqp=-oaymwEnCPYBEIoBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLD1CHR7QE3q6kv1_DTixlK4NEwaHg\",\n      \"url\": \"https://audio.jukehost.co.uk/01a26753-afdd-7216-af95-728282480831\"\n    }\n  },\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 349,\n    \"outcomeCondition\": \"ignore\",\n    \"title\": \"Real Estate\",\n    \"subtitle\": \"\",\n    \"content\": \"And there it was. My magnum opus. America reduced to it's knees at the sight of me, that's me and Claire always wanted. And yet it feels awfully calm. The streets are empty for the first time since I took power. Our dream achieved so easily, it feels like the jump from Representative to Vice President was harder than turning this ship around. A Titanic now unsunk. I walk to the window and look down at the street, people there small as rats, they've never been more than a means to an end and yet despite knowing they still fall for it. Every single time.</p>\\n<p>The inauguration goes as expected, my power consolidated, two chambers more than loyal to me, and here you are. Waiting like a dog to get my attention, it's pathetic. You truly thought that you had power over me? That your decisions truly mattered? No no, i always did what i wanted, i only made you think you mattered because it entertained me. Did you not learn anything from Zoe Barnes? A loyal sheep is only as important as it's shepherd makes it. And you, my friend, are worth nothing. You have done nothing of worth, have brought nothing of note. Your \",\n    \"image\": \"https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Screenshot%202026-11-10%20192557.png\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"not_has\",\n    \"answerConditionAnswer\": \"20806\",\n    \"answerConditionAnswers\": \"20806\",\n    \"audio\": {\n      \"title\": \"More Human Now\",\n      \"artist\": \"Jeff Beal\",\n      \"cover\": \"https://i.ytimg.com/vi/DlIgJVGfDQU/hqdefault.jpg?sqp=-oaymwEnCPYBEIoBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLD1CHR7QE3q6kv1_DTixlK4NEwaHg\",\n      \"url\": \"https://audio.jukehost.co.uk/01a1c802-d4e0-7034-9a7b-40a0caca0f6e\"\n    }\n  },\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 269,\n    \"outcomeCondition\": \"ignore\",\n    \"title\": \"Dunbar's Gamble Succeeds \",\n    \"subtitle\": \"\",\n    \"content\": \"<p>Despite Democrats being underwater in polls for almost 4 years, at times as bad as 18% under the Republicans but ever since she managed to take the nomination away from incumbent President Underwood the democrats have gotten a meteoric comeback in the polls climbing back and have taken the presidency yet again. The Republicans are now left to pick up the piece of an absolute disaster of a campaign, with their scandals and failures they are going to need to find a new direction to take so that they can hope to contest the 2020 election.</p>\\n<p>Heather Dunbar will take the oath of office as the first female President and a very progressive one at that. Her open criticism of corporations and practically calling America Works a Reaganesque program. Dunbar has made a lot of people happy and a lot of donors angry, her calls for minimum wage increases and pro-worker programs have made some believe that her victory will lead directly to a rise of a new progressive wing of the Democratic Party. The few progressive senators and congressmen that have been elected have already announced support for her and her victory. All that's left to see is whether she'll be able to pass anything of note.</p>\",\n    \"image\": \"https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Dunbar%20Ending\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"has\",\n    \"answerConditionAnswer\": \"20806\",\n    \"answerConditionAnswers\": \"20806\"\n  },\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 0,\n    \"outcomeCondition\": \"tie\",\n    \"title\": \"Flipism \",\n    \"subtitle\": \"\",\n    \"content\": \"<p>The people are angry. Nine weeks ago, we had an election in this country, but because two states refused to certify, neither Conway nor myself received the 270 electoral votes required for victory. So they gather here every morning to exercise their magnificent right, guaranteed by the First Amendment, to let their angry voices be heard.</p><p>And so, Thanksgiving, Christmas, and half of January have come and gone, and all three branches of government are in crisis. The Congress is in disarray, the Supreme Court is doubting justice and doomed to deadlock, and the executive branch is without a boss.</p><p> You see, my feeling is, I think the Founding Fathers, they just got tired. And really, can you blame them? I mean, you can't think of everything. Black swans, Murphy's Law. I mean, at a certain point, you just have to sign off and cross your goddamn fingers and hope for the best. Or adopt \\\"flipism,\\\" a pseudo-philosophy of life in which the most important decisions are made by the flipping of a coin. It was first introduced in the Disney comic book Flip Decision - one of my favorites - in which Donald Duck is persuaded by Professor Batty to make all the most important decisions based on the flipping of a coin.\\\"Life is but a gamble. Let flipism guide your ramble.\\\"</p><p>We've had this sort of trouble before. The election of 1800, Jefferson versus Burr. They wound up in a tie. 73 electoral votes each. That was the number required then, and that's when Congress tried to address what the Founding Fathers just couldn't imagine. And, poof, the Twelfth Amendment was born. And it says that if the states don't certify, it's the House that chooses the president and the Senate that chooses the vice president. Now the House is a bit of a mess, but the Senate is rather democratic in how they choose the VP. One person, one vote. But if there's a tie - and this is where Donald Duck comes in - it's resolved by the toss of a coin. A solution that's elegant as hell. But then there's no elegance in modern politics. It's mostly hell.</p><p>The identity of the next President of these United States is once again in the hands of a bunch of self-serving, money-hungry, boot-licking, power-seeking politicians who can be seduced or sucker punched or blackmailed into submission. And all I need is just one more vote than the other guy.</p><p>As you can see, the Founding Fathers didn't plan for this.</p><p>But I did.</p>\",\n    \"image\": \"https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Deadlock%20Ending\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"not_has\",\n    \"answerConditionAnswer\": \"\",\n    \"answerConditionAnswers\": \"\"\n  },\n  {\n    \"variable\": 0,\n    \"operator\": \"<\",\n    \"amount\": 269,\n    \"outcomeCondition\": \"loss\",\n    \"title\": \"Gutted\",\n    \"subtitle\": \"\",\n    \"content\": \"<p>In a shocking turnaround former Conway campaign manager Mark Usher has managed to turn the sinking Republican ship into a victory against the Democrats. Mark Usher was considered as a completely random pick as a compromise ever since the RNC deadlocked due to a huge amount of enthusiasm for the three main Republicans which eventually lead to the deadlock. But that's the story we all know. Who even is Mark Usher? His campaign has shown him to be a moderate Republican, akin to Conway in most aspects however differs from Conway on social issues, not being as conservative as he was.</p>\\n<p>That isn't much to go off of but it gives us a tiny glimpse at what his presidency might look like. For now Usher still remains relatively unknown to most Americans which will almost certainly cause him problems when it comes time for reelection or even the midterms. All we can hope for is that Usher will be a stable President that won't be embroiled in scandal like Walker and Underwood were.</p> \",\n    \"image\": \"https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Usher%20Ending\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"has\",\n    \"answerConditionAnswer\": \"20881\",\n    \"answerConditionAnswers\": \"20881\",\n    \"audio\": {\n      \"title\": \"To be King\",\n      \"artist\": \"Jeff Beal\",\n      \"cover\": \"\",\n      \"url\": \"https://audio.jukehost.co.uk/01a1d81e-7650-709b-a998-a78bb985a50a\"\n    }\n  },\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 0,\n    \"outcomeCondition\": \"ignore\",\n    \"title\": \"Conway wins the Election\",\n    \"subtitle\": \"\",\n    \"content\": \"\",\n    \"image\": \"https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Conway\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"ignore\",\n    \"answerConditionAnswer\": \"\",\n    \"answerConditionAnswers\": \"\"\n  }\n]",
+            "audioTitle": "Stamper's Grief",
             "audioArtist": "Jeff Beal",
             "audioCover": "https://i.ytimg.com/vi/DlIgJVGfDQU/hqdefault.jpg?sqp=-oaymwEnCPYBEIoBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLD1CHR7QE3q6kv1_DTixlK4NEwaHg",
-            "audioUrl": "https://audio.jukehost.co.uk/01a23e7f-ac62-733c-88fb-2d06028eafae",
-            "endingAccentColor": "#11299e",
-            "endingBackgroundColor": "#ffffff",
-            "endingTextColor": "#000000",
+            "audioUrl": "https://audio.jukehost.co.uk/01a26753-afdd-7216-af95-728282480831",
+            "endingAccentColor": "transparent",
+            "endingBackgroundColor": "#000000",
+            "endingTextColor": "#ffffff",
             "variableConditionOperator": "AND",
             "outcomeCondition": "ignore",
             "answerConditionType": "ignore",
