@@ -3630,4 +3630,3 @@ console.log("bonk");
     console.warn("Zoinks! Glorble could not find game_window.");
   }
 })();
-
